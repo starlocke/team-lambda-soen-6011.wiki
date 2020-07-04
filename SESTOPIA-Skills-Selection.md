@@ -1,0 +1,39 @@
+Skills Chosen (team members wise) -- 
+
+There are 15 Knowledge Areas in SWEBOK:
+
+1. Software Requirements
+      - chirag
+2. Software Design
+3. Software Construction
+4. Software Testing
+- Xiyun
+-（1）js testing tool? Jest? Mocha?
+-	(2) PHP testing tool?
+-	(3) postman for api testing?
+5. Software Maintenance
+- Hao
+6. Software Configuration Management
+- Victor
+- Git?
+- Jenkins?
+7. Software Engineering Management
+- Xiyun
+- jira?
+8. Software Engineering Process
+9. Software Engineering Models and Methods
+- Xiyun
+- agile? iterative?
+10. Software Quality
+- Xiyun
+- google performance analysis
+- publish beta to friends
+- blackbox testing?
+11. Software Engineering Professional Practice
+12. Software Engineering Economics
+13. Computing Foundations
+-  Warren
+- a
+- b
+14. Mathematical Foundations
+15. Engineering Foundations
