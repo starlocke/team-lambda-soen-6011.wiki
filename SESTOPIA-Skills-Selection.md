@@ -22,9 +22,7 @@ There are 15 Knowledge Areas in SWEBOK:
 - Preventive maintenance  
     Improve the reliability and maintainability of application software.
 6. Software Configuration Management
-- Victor
-- Git?
-- Jenkins?
+- **Victor -- SCM Automation (Design, Development, Maintenance, and Management): Pipelines for Builds, Tests (Functionality and Quality) and Deliverable Artifacts**
 7. Software Engineering Management
 - Xiyun
 - jira?
