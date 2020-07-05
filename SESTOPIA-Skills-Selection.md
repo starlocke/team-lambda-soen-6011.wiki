@@ -13,6 +13,10 @@ There are 15 Knowledge Areas in SWEBOK:
 - postman for api testing?
 5. Software Maintenance
 - Hao
+- Corrective maintenance
+- Adaptive maintenance
+- Perfective maintenance
+- Preventive maintenance
 6. Software Configuration Management
 - Victor
 - Git?
