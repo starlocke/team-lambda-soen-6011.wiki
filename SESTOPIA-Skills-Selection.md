@@ -8,9 +8,9 @@ There are 15 Knowledge Areas in SWEBOK:
 3. Software Construction
 4. Software Testing
 - Xiyun
--- js testing tool? Jest? Mocha?
--- PHP testing tool?
--- postman for api testing?
+- js testing tool? Jest? Mocha?
+- PHP testing tool?
+- postman for api testing?
 5. Software Maintenance
 - Hao
 6. Software Configuration Management
