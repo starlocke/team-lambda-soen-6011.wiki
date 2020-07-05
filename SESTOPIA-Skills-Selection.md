@@ -31,9 +31,7 @@ There are 15 Knowledge Areas in SWEBOK:
 - blackbox testing?
 11. Software Engineering Professional Practice
 12. Software Engineering Economics
-13. Computing Foundations
--  Warren
-- a
-- b
+13. **Computing Foundations**
+* **(Warren) _RESTful API development with a functional programming language (Clojure)_**
 14. Mathematical Foundations
 15. Engineering Foundations
