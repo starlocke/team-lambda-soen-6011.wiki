@@ -13,8 +13,8 @@ There are 15 Knowledge Areas in SWEBOK:
 - postman for api testing?
 5. Software Maintenance
 - Hao
-- Corrective maintenance
-  An error that has occurred but has not been discovered during the system testing phase。
+- Corrective maintenance  
+    An error that has occurred but has not been discovered during the system testing phase。
 - Adaptive maintenance
 - Perfective maintenance
 - Preventive maintenance
