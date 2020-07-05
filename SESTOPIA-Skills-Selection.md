@@ -14,10 +14,13 @@ There are 15 Knowledge Areas in SWEBOK:
 5. Software Maintenance
 - Hao
 - Corrective maintenance  
-    An error that has occurred but has not been discovered during the system testing phase。
-- Adaptive maintenance
-- Perfective maintenance
-- Preventive maintenance
+    An error that has occurred but has not been discovered during the system testing phase.
+- Adaptive maintenance  
+    Maintain in response to changes in information technology and management needs.
+- Perfective maintenance  
+    Expand functions and improve performance.
+- Preventive maintenance  
+    Improve the reliability and maintainability of application software.
 6. Software Configuration Management
 - Victor
 - Git?
