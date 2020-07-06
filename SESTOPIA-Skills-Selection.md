@@ -4,6 +4,6 @@
 |    Hardik Vora    	|       Software Construction       	| Test-driven Development                                                                                                                                 	|
 |    Xiyun Zhang    	|          Software Testing         	| API Testing using Postman                                                                                                                               	|
 |     Victor Yap    	| Software Configuration Management 	| SCM Automation  (Design, Development, Maintenance, and Management):  Pipelines for Builds,  Tests (Functionality and Quality) and Deliverable Artifacts 	|
-| Warren Mark White 	|       Computing Foundations       	| RESTful API programming with a functional programming language                                                                                          	|
+| Warren Mark White 	|       Computing Foundations       	| RESTful API programming                                                                                          	|
 |     Hao Zhang     	|  Software Engineering Management  	| Using Kanban system to achieve agile development and improve team development efficiency                                                                	|
-|    Manish Yadav   	|                 ??                	| ??                                                                                                                                                      	|
+|    Manish Yadav   	|          Software Design              | Designing User Interfaces for Accessibility                                                                                                                                                      	|
