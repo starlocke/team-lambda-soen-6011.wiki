@@ -3,7 +3,7 @@ Skills Chosen (team members wise) --
 There are 15 Knowledge Areas in SWEBOK:
 
 1. Software Requirements
-     --Elicitation Techniques-Chirag
+- **Chirag - Elicitation Techniques**
 2. Software Design
 3. Software Construction
 - **Hardik - Test Driven Development**
