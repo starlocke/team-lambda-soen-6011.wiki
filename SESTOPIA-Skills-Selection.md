@@ -1,27 +1,9 @@
-Skills Chosen (team members wise) -- 
-
-There are 15 Knowledge Areas in SWEBOK:
-
-1. Software Requirements
-- **Chirag - Elicitation Techniques**
-2. Software Design
-3. Software Construction
-- **Hardik - Test Driven Development**
-4. Software Testing
-- Xiyun
-- be able to write api tests on postman
-5. Software Maintenance
-6. Software Configuration Management
-- **Victor -- SCM Automation (Design, Development, Maintenance, and Management): Pipelines for Builds, Tests (Functionality and Quality) and Deliverable Artifacts**
-7. **Software Engineering Management**
-- **Hao -- Using kanban system to achieve agile development and improve team development efficiency**
-8. Software Engineering Process
--Hardik - Software Life Cycles
-9. Software Engineering Models and Methods
-10. Software Quality
-11. Software Engineering Professional Practice
-12. Software Engineering Economics
-13. **Computing Foundations**
-* **(Warren) _RESTful API development with a functional programming language (Clojure)_**
-14. Mathematical Foundations
-15. Engineering Foundations
+|       Name       	|          SWEBOK Category          	| Chosen Skill                                                                                                                                            	|
+|:-----------------:	|:---------------------------------:	|---------------------------------------------------------------------------------------------------------------------------------------------------------	|
+|    Chirag Vora    	|       Software Requirements       	| Elicitation Techniques                                                                                                                                  	|
+|    Hardik Vora    	|       Software Construction       	| Test-driven Development                                                                                                                                 	|
+|    Xiyun Zhang    	|          Software Testing         	| API Testing using Postman                                                                                                                               	|
+|     Victor Yap    	| Software Configuration Management 	| SCM Automation  (Design, Development, Maintenance, and Management):  Pipelines for Builds,  Tests (Functionality and Quality) and Deliverable Artifacts 	|
+| Warren Mark White 	|       Computing Foundations       	| RESTful API programming with a functional programming language                                                                                          	|
+|     Hao Zhang     	|  Software Engineering Management  	| Using Kanban system to achieve agile development and improve team development efficiency                                                                	|
+|    Manish Yadav   	|                 ??                	| ??                                                                                                                                                      	|
