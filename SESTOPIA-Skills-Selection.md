@@ -14,7 +14,7 @@ There are 15 Knowledge Areas in SWEBOK:
 6. Software Configuration Management
 - **Victor -- SCM Automation (Design, Development, Maintenance, and Management): Pipelines for Builds, Tests (Functionality and Quality) and Deliverable Artifacts**
 7. Software Engineering Management
-- **Hao -- Using kanban system to achieve agile development and improve team development efficiency
+* **Hao -- Using kanban system to achieve agile development and improve team development efficiency
 8. Software Engineering Process
 -Hardik - Software Life Cycles
 9. Software Engineering Models and Methods
