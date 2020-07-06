@@ -9,7 +9,7 @@ There are 15 Knowledge Areas in SWEBOK:
 - **Hardik - Test Driven Development**
 4. Software Testing
 - Xiyun
-- postman api tests
+- be able to write api tests on postman
 5. Software Maintenance
 - Hao
 - Corrective maintenance  
