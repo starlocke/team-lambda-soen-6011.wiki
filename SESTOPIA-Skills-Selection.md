@@ -26,6 +26,7 @@ There are 15 Knowledge Areas in SWEBOK:
 - be able to coordinate between team members, prioritize tasks, analysis and predict possible risks
 - be able to use a kanban board to keep track of everyone's work
 8. Software Engineering Process
+-Hardik - Software Life Cycles
 9. Software Engineering Models and Methods
 - Xiyun
 - be able to hold an agile mindset
