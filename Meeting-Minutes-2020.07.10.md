@@ -40,4 +40,5 @@ Dropped as a candidate, because we don't want to "build from scratch". Would als
 
 # Webiny (JS, NodeJS, React, GraphQL)
 
+- Requires: AWS account, Mongo DB in the cloud -- won't likely be a strong candidate.
 
