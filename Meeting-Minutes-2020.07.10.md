@@ -21,7 +21,7 @@ Dropped as a candidate, because we don't want to "build from scratch". Would als
 
 Dropped as a candidate, because we don't want to "build from scratch". Would also be database-oriented in its default way of development, probably not what we want for a six-week project.
 
-# Grav (PHP)
+# Grav (PHP) <--- we are leaning towards this as the tech choice for this project
 
 - Much of the same ideas as Gatsby
     - Markdown --> HTML
