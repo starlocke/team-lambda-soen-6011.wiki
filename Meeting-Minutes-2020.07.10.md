@@ -78,8 +78,9 @@ We demonstrated the de-facto method of "uploading" images to GitHub's wiki. (TLD
 
 2. DEADLINES:
 
-- July 17 - Draft of your article
-- July 24 - Final of your article
-- July 20 - July 27 --- start producing "the documentation" and "the presentation"
-- July 27 -- DELIVERABLE 1
-- August 12 -- DELIVERABLE 2
+- July 17 - You must have started playing with GitHub's wiki
+- July 24 - Your article draft is filling up nicely
+- July 27 -- Visibility Marker of "initial draft of website"
+- Aug 1 - August 14 --- start producing "the documentation" and "the presentation"
+- August 12 -- DELIVERABLE 2 "PRESENTATION"
+- August 14 -- DELIVERABLE 1 "CODE"
