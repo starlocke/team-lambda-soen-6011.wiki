@@ -23,6 +23,13 @@ Dropped as a candidate, because we don't want to "build from scratch". Would als
 
 # Grav (PHP)
 
+- Much of the same ideas as Gatsby
+    - Markdown --> HTML
+    - Themes
+    - "Web Admin" out of the box
+    - "Automatic Two-Way Sync to GitHub" (or other Git Repos?) via first-party plugin
+
+- Search is presumably server-side.
 
 # Gatsby (JS, React, GraphQL)
 
