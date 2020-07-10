@@ -56,3 +56,5 @@ Warren loves the idea of "directly publishing from GitHub".
 Let's say we aim for 2-3 paragraphs per "bullet point" (each item in the project description "template" for each skill) -- that should give just enough content to satisfy exhibiting that you've become an expert on the subject.
 
 For starters, we'll directly produce our SESTOPIA content in this repo's wiki -- and plan to migrate it into the real "content folder" later for deployment.
+
+We demonstrated the de-facto method of "uploading" images to GitHub's wiki. (TLDR -- clone it locally, commit the stuff, push it out to "upload" new multimedia) --- USE THE **/img/** sub-directory!!!
