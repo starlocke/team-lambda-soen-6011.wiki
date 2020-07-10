@@ -13,8 +13,12 @@ Absent:
 
 Tech Stacks:
 
-A - Laravel (PHP)
-B - Gatsby (JS, React, GraphQL)
-C - Grav (PHP)
-D - Webiny (JS, NodeJS, React, GraphQL)
-E - Spring (Java)
+# Laravel (PHP)
+
+# Gatsby (JS, React, GraphQL)
+
+# Grav (PHP)
+
+# Webiny (JS, NodeJS, React, GraphQL)
+
+# Spring (Java)
