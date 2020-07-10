@@ -15,10 +15,22 @@ Tech Stacks:
 
 # Laravel (PHP)
 
-# Gatsby (JS, React, GraphQL)
+Dropped as a candidate, because we don't want to "build from scratch". Would also be database-oriented in its default way of development, probably not what we want for a six-week project.
+
+# Spring (Java)
+
+Dropped as a candidate, because we don't want to "build from scratch". Would also be database-oriented in its default way of development, probably not what we want for a six-week project.
 
 # Grav (PHP)
 
+
+# Gatsby (JS, React, GraphQL)
+
+- Static
+- Hot reload in development
+- Fully static in production
+- Search by brute-forcing the "whole dataset" on the client-side.
+
 # Webiny (JS, NodeJS, React, GraphQL)
 
-# Spring (Java)
+
