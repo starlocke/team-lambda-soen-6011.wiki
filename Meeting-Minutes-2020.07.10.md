@@ -46,3 +46,10 @@ Warren loves the idea of "directly publishing from GitHub".
 
 - Requires: AWS account, Mongo DB in the cloud -- won't likely be a strong candidate.
 
+# Going forward on technology
+
+- We'll Proof-of-Concept a "very good accessibility site" in both Grav and Gatsby (improves odds of success, reduces risk)
+- The rest of the team shall focus on producing their content in Markdown + Graphics + Hyperlinks (to multimedia, references, youtube, etc)
+
+# How much content to produce?
+
