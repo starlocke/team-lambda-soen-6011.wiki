@@ -58,6 +58,21 @@ Warren loves the idea of "directly publishing from GitHub".
 
 Let's say we aim for 2-3 paragraphs per "bullet point" (each item in the project description "template" for each skill) -- that should give just enough content to satisfy exhibiting that you've become an expert on the subject.
 
+These points:
+
+- Name of Skill
+- Classification of Skill
+- Prerequisites for Skill
+- Related Software Engineering Area(s)
+- Rationale for Skill
+- Roles for Skill
+- Work Related to Skill (Related Activities and Artifacts)
+- Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
+- Role of Academia or Industry in Cultivating the Skill
+- Tools Supporting the Skill
+- Skill Self-Assessment (My Skill Score (1 – 10) and Reasons for Self-Assigned Score)
+- References
+
 For starters, we'll directly produce our SESTOPIA content in this repo's wiki -- and plan to migrate it into the real "content folder" later for deployment.
 
 We demonstrated the de-facto method of "uploading" images to GitHub's wiki. (TLDR -- clone it locally, commit the stuff, push it out to "upload" new multimedia) --- USE THE `/img/` sub-directory!!!
