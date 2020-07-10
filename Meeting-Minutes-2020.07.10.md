@@ -29,6 +29,8 @@ Dropped as a candidate, because we don't want to "build from scratch". Would als
     - "Web Admin" out of the box
     - "Automatic Two-Way Sync to GitHub" (or other Git Repos?) via first-party plugin
 
+- It's easy to "admin" using its "admin" mode.
+
 - Search is presumably server-side.
 
 - Warren dislikes the idea of "server side hosting".
@@ -39,6 +41,7 @@ Dropped as a candidate, because we don't want to "build from scratch". Would als
 - Hot reload in development
 - Fully static in production
 - Search by brute-forcing the "whole dataset" on the client-side.
+- It's VERY technical.
 
 Warren loves the idea of "directly publishing from GitHub".
 
@@ -64,8 +67,8 @@ We demonstrated the de-facto method of "uploading" images to GitHub's wiki. (TLD
 - Scaleability? Do we anticipate the need to "scale up" the content and search systems?
 - Authors of content? Is it restricted to just the team? Or, is it more like Wikipedia and ANYBODY can edit stuff?
    - Do we want a "comments" system? (related to above)
+- Let's say we "sell" SESTOPIA -- we'd probably want a "low tech skill" capability for editing articles, right?
 - (Please add other game-changing questions here!)
-
 
 # Action Item
 
