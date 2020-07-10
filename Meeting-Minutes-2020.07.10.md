@@ -58,3 +58,16 @@ Let's say we aim for 2-3 paragraphs per "bullet point" (each item in the project
 For starters, we'll directly produce our SESTOPIA content in this repo's wiki -- and plan to migrate it into the real "content folder" later for deployment.
 
 We demonstrated the de-facto method of "uploading" images to GitHub's wiki. (TLDR -- clone it locally, commit the stuff, push it out to "upload" new multimedia) --- USE THE `/img/` sub-directory!!!
+
+# Broad Questions
+
+- Scaleability? Do we anticipate the need to "scale up" the content and search systems?
+- Authors of content? Is it restricted to just the team? Or, is it more like Wikipedia and ANYBODY can edit stuff?
+   - Do we want a "comments" system? (related to above)
+- (Please add other game-changing questions here!)
+
+
+# Action Item
+
+Would a purely static website be acceptable? OR -- must there be an "active" server-side service? (ie: JavaScript or PHP) -- TO: Professor and both TAs.
+
