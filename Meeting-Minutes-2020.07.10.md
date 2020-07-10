@@ -31,12 +31,16 @@ Dropped as a candidate, because we don't want to "build from scratch". Would als
 
 - Search is presumably server-side.
 
+- Warren dislikes the idea of "server side hosting".
+
 # Gatsby (JS, React, GraphQL)
 
 - Static
 - Hot reload in development
 - Fully static in production
 - Search by brute-forcing the "whole dataset" on the client-side.
+
+Warren loves the idea of "directly publishing from GitHub".
 
 # Webiny (JS, NodeJS, React, GraphQL)
 
