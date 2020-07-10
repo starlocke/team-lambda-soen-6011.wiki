@@ -53,3 +53,4 @@ Warren loves the idea of "directly publishing from GitHub".
 
 # How much content to produce?
 
+Let's say we aim for 2-3 paragraphs per "bullet point" (each item in the project description "template" for each skill) -- that should give just enough content to satisfy exhibiting that you've become an expert on the subject.
