@@ -70,7 +70,16 @@ We demonstrated the de-facto method of "uploading" images to GitHub's wiki. (TLD
 - Let's say we "sell" SESTOPIA -- we'd probably want a "low tech skill" capability for editing articles, right?
 - (Please add other game-changing questions here!)
 
-# Action Item
+# Action Items
 
-Would a purely static website be acceptable? OR -- must there be an "active" server-side service? (ie: JavaScript or PHP) -- TO: Professor and both TAs.
+1. Would a purely static website be acceptable? OR -- must there be an "active" server-side service? (ie: JavaScript or PHP) -- TO: Professor and both TAs.
 
+2. What is "the presentation"? We need to know the format of this.
+
+2. DEADLINES:
+
+- July 17 - Draft of your article
+- July 24 - Final of your article
+- July 20 - July 27 --- start producing "the documentation" and "the presentation"
+- July 27 -- DELIVERABLE 1
+- August 12 -- DELIVERABLE 2
