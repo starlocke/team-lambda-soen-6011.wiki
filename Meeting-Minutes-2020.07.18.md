@@ -5,10 +5,10 @@ Attendance:
 - Manish
 - Hardik
 - Chirag
+- Hao
 
 Absent:
 
-- Hao
 - Xiyun
 
 This is a draft agenda, with an aggressive time estimate:
