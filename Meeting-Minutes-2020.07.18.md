@@ -45,3 +45,4 @@ This is a draft agenda, with an aggressive time estimate:
     * What is "Related Software Engineering Area(s)"?? What if it's the SWEBOK 15 topic areas?? -- and what if we show relative relationships somehow??
     * "References" -- We need a standardized Bibliography format!!!!
       * https://www.citethisforme.com/ -- we can use this to help normalize the things -- Warren recommends the Harvard Format
+      * It is now part of the template
