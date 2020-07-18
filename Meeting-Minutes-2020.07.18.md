@@ -41,3 +41,4 @@ This is a draft agenda, with an aggressive time estimate:
     * action: we must now submit our drafts articles into our Github Wiki -- and in the middle of the week -- we must read and critique each other's articles (whatever is available so far)
       * follow the template from the wiki
     * choose our technology
+      * tomororow night, sunday -- open votes all day (discord -- use a "vote bot" if possible) -- deadline: 10pm
