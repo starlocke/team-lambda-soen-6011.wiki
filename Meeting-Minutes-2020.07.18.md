@@ -20,11 +20,12 @@ This is a draft agenda, with an aggressive time estimate:
     * navigation - avoiding "dropdown hover menus" are nice for accessibility reasons
     * taxonomy - we need a more "solid" / "tailored" taxonomy
   * Hardik:
-    * a
+    * search bar context? -- response: search engine will search OUR Sestopia
   * Manish:
-    * b
+    * should we provide references within our articles? -- response: we shall always provide references. why? (A) to make our site seem authentic (B) don't want to be plagiarizing
   * Victor:
-    * c
+    * author biographies
+    * 
 - full text search engine? [5 minutes]
 - can we delegate some people to focus on accessibility and present their findings and strategies next time? [10 minutes]
 - varia [10 minutes]
