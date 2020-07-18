@@ -38,4 +38,5 @@ This is a draft agenda, with an aggressive time estimate:
     * Manish has the "accessibility" topic
     * Victor has an interest
 - varia [10 minutes]
-    * 
+    * action: we must now submit our drafts articles into our Github Wiki -- and in the middle of the week -- we must read and critique each other's articles (whatever is available so far)
+      * follow the template from the wiki
