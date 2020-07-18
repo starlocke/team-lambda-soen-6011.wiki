@@ -4,10 +4,10 @@ Attendance:
 - Warren
 - Manish
 - Hardik
+- Chirag
 
 Absent:
 
-- Chirag ?
 - Hao
 - Xiyun
 
