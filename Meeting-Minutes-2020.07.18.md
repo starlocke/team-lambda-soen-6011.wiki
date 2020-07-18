@@ -35,5 +35,7 @@ This is a draft agenda, with an aggressive time estimate:
     * Gatsby can be full-text indexed by "Algolia"
     * We presume that Grav's "simplesearch" is inherently a full-text search
 - can we delegate some people to focus on accessibility and present their findings and strategies next time? [10 minutes]
+    * Manish has the "accessibility" topic
+    * Victor has an interest
 - varia [10 minutes]
-
+    * 
