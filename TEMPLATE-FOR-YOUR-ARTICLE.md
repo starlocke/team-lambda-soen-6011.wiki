@@ -1,4 +1,4 @@
-# --YOUR SKILL NAME--
+# <YOUR SKILL NAME>
 
 ...
 
@@ -42,6 +42,11 @@
 
 ...
 
+I am talking about Patterns (Duda, Hart and Stork, 2001).
+
 ## References
 
 ...
+
+- Duda, R., Hart, P. and Stork, D., 2001. Pattern Classification. New York: Wiley.
+
