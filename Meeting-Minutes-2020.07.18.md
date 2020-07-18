@@ -32,6 +32,8 @@ This is a draft agenda, with an aggressive time estimate:
       * who is our audience? people interested in software engineering. we'll try to choose and integrate some "respectable" (ie: famous) advertising system -- maybe we'll make a few cents/dollars!
     * "reader comments"? no, but, we'll offer some kind of "contact us" information (maybe just an e-mail address)
 - full text search engine? [5 minutes]
+    * Gatsby can be full-text indexed by "Algolia"
+    * We presume that Grav's "simplesearch" is inherently a full-text search
 - can we delegate some people to focus on accessibility and present their findings and strategies next time? [10 minutes]
 - varia [10 minutes]
 
