@@ -40,3 +40,4 @@ This is a draft agenda, with an aggressive time estimate:
 - varia [10 minutes]
     * action: we must now submit our drafts articles into our Github Wiki -- and in the middle of the week -- we must read and critique each other's articles (whatever is available so far)
       * follow the template from the wiki
+    * choose our technology
