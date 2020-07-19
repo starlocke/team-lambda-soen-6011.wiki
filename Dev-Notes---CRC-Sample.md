@@ -1,3 +1,6 @@
+A sample CRC Diagram, based on:
+http://www.agilemodeling.com/artifacts/crcModel.htm
+
 ![](out/Dev-Notes---CRC-Sample/CRC-Sample.svg)
 
 <!--
