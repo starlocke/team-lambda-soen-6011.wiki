@@ -1,4 +1,4 @@
-# <YOUR SKILL NAME>
+# [YOUR SKILL NAME]
 
 ...
 
