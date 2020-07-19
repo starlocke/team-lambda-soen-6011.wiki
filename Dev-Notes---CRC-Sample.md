@@ -48,3 +48,6 @@ namespace Order {
 ```
 -->
 
+Further reference materials:
+
+- http://c2.com/doc/oopsla89/paper.html
