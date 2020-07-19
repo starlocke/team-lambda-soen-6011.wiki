@@ -1,4 +1,4 @@
-![](out\Dev-Notes---CRC-Sample\CRC-Sample.svg)
+![](out/Dev-Notes---CRC-Sample/CRC-Sample.svg)
 
 <!--
 ```
