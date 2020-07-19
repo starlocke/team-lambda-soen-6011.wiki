@@ -1,3 +1,0 @@
-...
-
-![The Goblin Slayer](img/auto-scm/goblin-slayer.png)
