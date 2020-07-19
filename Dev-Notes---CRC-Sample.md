@@ -1,5 +1,7 @@
-A sample CRC Diagram, based on:
+Sample CRC Diagrams, based on:
 http://www.agilemodeling.com/artifacts/crcModel.htm
+
+## PlantUML Style
 
 ![](out/Dev-Notes---CRC-Sample/CRC-Sample.svg)
 
@@ -48,6 +50,25 @@ namespace Order {
 ```
 -->
 
-Further reference materials:
+## GitHub Markdown Style
+
+| **_Customer_** ||
+| --------------- | --------------- |
+| places orders   | orders |
+| knows name
+| knows address
+| knows customer number
+| knows order history
+
+| **_Order_** ||
+| ------------------------ | ---------- |
+| knows placement date     | OrderItem
+| knows delivery date
+| knows total
+| knows applicable taxes
+| knows order number
+| knows order items
+
+## Further reference materials
 
 - http://c2.com/doc/oopsla89/paper.html
