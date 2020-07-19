@@ -3,7 +3,9 @@
 <!--
 ```
 @startuml CRC-Sample
+
 left to right direction
+skinparam handwritten true
 skinparam packageStyle rectangle
 skinparam ClassFontStyle italic
 hide circle
