@@ -2,7 +2,7 @@
 |:-----------------:	|:---------------------------------:	|---------------------------------------------------------------------------------------------------------------------------------------------------------	|
 |    Chirag Vora    	|       Software Requirements       	| Elicitation Techniques                                                                                                                                  	|
 |    Hardik Vora    	|       Software Construction       	| Developer Test-driven Development (Unit Testing)                                                                                                                                 	|
-|    Xiyun Zhang    	|          Software Testing         	| API Testing                                                                                                                               	|
+|    Xiyun Zhang    	|          Software Testing         	| API Testing design                                                                                                                            	|
 |     Victor Yap    	| Software Configuration Management 	| SCM Automation  (Design, Development, Maintenance, and Management):  Pipelines for Builds,  Tests (Functionality and Quality) and Deliverable Artifacts 	|
 | Warren Mark White 	|       Computing Foundations       	| RESTful API programming                                                                                          	|
 |     Hao Zhang     	|  Software Engineering Management  	| Using Kanban system to achieve agile development and improve team development efficiency                                                                	|
