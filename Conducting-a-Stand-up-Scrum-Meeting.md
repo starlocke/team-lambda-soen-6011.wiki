@@ -5,7 +5,7 @@ The daily Scrum meeting, also known as the daily stand-up, is the daily meeting 
 ## Classification of Skill
 - Human Relation Skills: 7  
 - Conceptual Skills: 4  
-![A chart showing the classification mixture for the skill of scrum meeting](https://image-charts.com/chart?chan=1500%2CeaseOutBounce&chco=f57676%7C68cefd&chd=t%3A7%2C4&chdl=Human%20Relation%20Skills%7CConceptual%20Skills&chl=7%7C4&chli=11&chs=700x500&cht=pd&chtt=Classification%20of%20Skill)
+![A chart showing the classification mixture for the skill of scrum meeting](https://image-charts.com/chart?chan=1500%2CeaseOutBounce&chco=f57676%7C68cefd&chd=t%3A7%2C4&chdl=Human%20Relation%20Skills%7CConceptual%20Skills&chl=7%7C4&chli=11&chs=500x300&cht=pd&chtt=Classification%20of%20Skill)
 ## Prerequisites for Skill
 
 ...
