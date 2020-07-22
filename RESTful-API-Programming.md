@@ -43,7 +43,9 @@ Industry has a plethora of roles and openings that explicitly require a strong u
 ## Tools Supporting the Skill
 
 * Code Editors and Integrated Development Environments
+  
   Examples of code editors: Microsoft Visual Studio Code, vim, emacs
+  
   Examples of IDEs: IntelliJ, RubyMine (both by JetBrains), Eclipse
 
 * 
