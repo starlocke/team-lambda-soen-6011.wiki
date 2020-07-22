@@ -42,22 +42,38 @@ Industry has a plethora of roles and openings that explicitly require a strong u
 
 ## Tools Supporting the Skill
 
-* Code Editors and Integrated Development Environments
+* **Code Editors and Integrated Development Environments** --
   
-  Examples of code editors: Microsoft Visual Studio Code, vim, emacs
+  _Examples of code editors:_ Microsoft Visual Studio Code, vim, emacs
   
-  Examples of IDEs: IntelliJ, RubyMine (both by JetBrains), Eclipse
+  _Examples of IDEs:_ IntelliJ, RubyMine (both by JetBrains), Eclipse
 
-* 
+* **Compilers or Interpreters for the Programming Language of choice** -- 
+  
+  For instance, if Ruby is the language of choice, say with the Ruby on Rails framework, then _YARV_ and _MRI_ would be common choices depending on the version of Ruby chosen.
+
+  Consider another example in Java, say with JAX-RS, then the `javac` compiler which comes along with JDK would be used.
+
+* **Task Runners** -- 
+
+  Often with the development of RESTful APIs, there come numerous development tasks like concatenating files, seeding a database, spinning up a web server etc. 
+
+  For example, when using the NodeJS runtime, _Grunt_ and _Gulp_ prove to be preferred choices.
+
+  Consider Ruby and the Rails environment, _Rake_ is what is often used.
+
+* **Debuggers & Runtime Developer Consoles** --
+
+  In the process of development of RESTful APIs, the need for debugging becomes evident and necessary; debuggers and runtime developer consoles provide this required tooling.
+   
+  Consider the example of Ruby and the Rails framework, _pry_ or _pry-byebug_ are common choices.
+
+  When using PHP, say with the _Symfony_ framework, _PsySH_ is often used.
 
 ## Skill Self-Assessment (My Skill Score (1 – 10) and Reasons for Self-Assigned Score)
 
 ...
 
-I am talking about Patterns (Duda, Hart and Stork, 2001).
-
 ## References
 
 ...
-
-- Duda, R., Hart, P. and Stork, D., 2001. Pattern Classification. New York: Wiley.
