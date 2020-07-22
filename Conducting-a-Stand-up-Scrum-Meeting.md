@@ -9,8 +9,14 @@ Conducting a Stand-up scrum meeting
 - Conceptual Skills: 4  
 ![A chart showing the classification mixture for the skill of scrum meeting](https://image-charts.com/chart?chan=1500%2CeaseOutBounce&chco=f57676%7C68cefd&chd=t%3A7%2C4&chdl=Human%20Relation%20Skills%7CConceptual%20Skills&chl=7%7C4&chli=11&chs=500x300&cht=pd&chtt=Classification%20of%20Skill)
 ## Prerequisites for Skill
+- Understanding of Agile software development methodologies, values, and practices
+- Familiar with Scale Agile Framework (SAFe)
+- Outstanding facilitation skills, interpersonal skills, and experience working with a multi-disciplinary team
+- understanding of the software development lifecycle
+- exceptional communication skills, organization, and time management skills
+- Self-confidence
+- Creative, resourceful, and innovative at tackling complex challenges and resolving problems
 
-...
 
 ## Related Software Engineering Area(s)
 
