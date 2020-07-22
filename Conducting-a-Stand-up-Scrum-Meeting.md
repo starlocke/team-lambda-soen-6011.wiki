@@ -3,8 +3,8 @@ Conducting a Stand-up scrum meeting
 The daily Scrum meeting, also known as the daily stand-up, is the daily meeting where your software development team gathers to provide project status updates about what has been done, what needs to be done, and where there are issues.
 
 ## Classification of Skill
--Human Relation Skills: 7  
--Conceptual Skills: 4  
+- Human Relation Skills: 7  
+- Conceptual Skills: 4  
 
 ## Prerequisites for Skill
 
