@@ -1,4 +1,5 @@
-# Leading a scrum meeting
+# Name of Skill
+Conducting a Stand-up scrum meeting
 
 ...
 
