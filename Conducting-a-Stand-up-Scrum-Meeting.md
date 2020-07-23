@@ -19,16 +19,16 @@ Conducting a Stand-up scrum meeting
 
 
 ## Related Software Engineering Area(s)
+- Agile Software Development
 
-...
 
 ## Rationale for Skill
 
-...
 
 ## Roles for Skill
-
-...
+- **Product Owner**: The person with the product vision
+- **Scrum Master**: The scrum expert who helps the team build the product according to the scrum framework
+- **Development Team**: The team members who execute the work
 
 ## Work Related to Skill (Related Activities and Artifacts)
 
