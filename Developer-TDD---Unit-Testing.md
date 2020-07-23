@@ -23,14 +23,32 @@ Test Driven Development Testing
 - Code should be work last long for readable and maintainable purposes.
 
 ## Related Software Engineering Area(s)
+- We can divide skill in 4 parts and think as scientific process.
+> - Question
+> - Prediction
+> - Experiment
+> - Subject
+- “With TDD, instead of learning things about the world, we’re creating a new world that should conform to our specifications.” 
+- So, questions are like actual requirements.
+- Thus, **Software Requirements** are related to TDD.
+> - As maintained in prerequisites, requirements are necessary before development.
+> - We can narrow down Software Requirements area to **Requirements Elicitation**. 
+- Then, prediction is about predicting output of failed test case.
+- Experiment is like actual test.
+- So, it is related with **Software Testing**.
+> - The skill can be related with various techniques of testing because initially requirements are build as wrong implementation to see exact fault.
+> - This process will continue until the expected output do not match.
+> - This area go down to **Test Techniques** and **Software Testing Tools**.
+- Once you know the fault via experiment in terms of test assertion, you can move forward with the requirement/feature for the development.
+- At last, subject is alike code implementation that can be related to **Software Construction**.
+> - Narrow down to **Practical Considerations**, **Construction Technologies**, **Software Construction Tools**.
 
-- Software Requirements
-
-- Software Construction
-
-- Software Testing
-
-- Software Quality
+Scientific Method | TDD | Software Engineering Area
+---------------------|-------|---------------------
+Question|Requirement|Software Requirements
+Prediction|Expected Output|----------------------------
+Experiment|Test Assertion|Software Testing
+Subject|Implementation Code|Software Construction
 
 ## Rationale for Skill
 
@@ -57,14 +75,14 @@ Test Driven Development Testing
 
 ## Work Related to Skill (Related Activities and Artifacts)
 
-- Write failing test code which failed due to the mismatch of the code with the expected test behavior. (RED box) (Figure 1)
+- Write failing test code which failed due to the mismatch of the code with the expected test behavior. (RED box in Image 1)
 
-- Then, just focus on writing code to pass the test. (GREEN box) (Figure 1)
+- Then, just focus on writing code to pass the test. (GREEN box in Image 1)
 
-- Now, test the code again and make sure with functionality. (REFACTOR box) (Figure 1)
+- Now, test the code again and make sure with functionality. (REFACTOR box in Image 1)
 
-- At the end, commit your code in repository and integrate with other code. (INTEGRATE box) (Figure 1)
-- 
+- At the end, commit your code in repository and integrate with other code. (INTEGRATE box in Image 1)
+! [Image 1](https://www.google.com/search?q=tdd+images&rlz=1C1CHBF_enCA864CA864&sxsrf=ALeKk00DtzvqdX_J5qRnXy9-D3L6yp5YSA:1595450188413&source=lnms&tbm=isch&sa=X&ved=2ahUKEwiAsvKN2-HqAhVthHIEHV_mCqoQ_AUoAXoECA0QAw&biw=1396&bih=686#imgrc=uLvSVrYmp416RM "Life-cycle of TDD")
 
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
@@ -74,7 +92,8 @@ Test Driven Development Testing
 > 
 > - https://www.youtube.com/watch?time_continue=142&v=lj5nnGa_DIw&feature=emb_logo
 - Example 2 –
-> - C# code test case (Figure 2)
+> - C# code test case (Image 2)
+> ! [Image 2](https://www.google.com/search?q=unit+test+code+example+toptal+isPalimdrome&tbm=isch&ved=2ahUKEwjfhr2I3eHqAhUR06wKHVTzBTcQ2-cCegQIABAA&oq=unit+test+code+example+toptal+isPalimdrome&gs_lcp=CgNpbWcQA1D4uQNY8tADYI3UA2gAcAB4AIABe4gB5wmSAQM5LjSYAQCgAQGqAQtnd3Mtd2l6LWltZ8ABAQ&sclient=img&ei=WaUYX5_2N5GmswXU5pe4Aw&bih=686&biw=1396&rlz=1C1CHBF_enCA864CA864#imgrc=2sGnlccUQJz73M "Unit testing")
 
 ## Role of Academia or Industry in Cultivating the Skill
 
@@ -124,6 +143,12 @@ Test Driven Development Testing
 ## Skill Self-Assessment (My Skill Score (1 – 10) and Reasons for Self-Assigned Score)
 
 - 6
+- I read some articles based on TDD to gain some level of basic as well as intermediate knowledge.
+- Primarily, I used this skill in my academia mainly in projects.
+- Especially in the subject APP (Advanced Programming Practices), project RISK game development, I tried TDD testing skill.
+- From that, I earned basic coding experience in JAVA language in general and Junit in particular.
+- With that testing support, I modified code to develop actual requirement of fortification (one requirement).
+- However, I didn’t face any real-world experience yet.
 
 ## References
 
@@ -172,3 +197,5 @@ Test Driven Development Testing
 - https://devops.com/the-benefits-of-test-driven-development/#:~:text=TDD%20Benefits&text=Because%20put%20in%20its%20simplest,user%20interfaces%20to%20achieve%20that.
 
 - https://dev.to/hudsonburgess7/7-reasons-you-should-be-using-test-driven-development
+
+- https://medium.com/javascript-scene/testing-software-what-is-tdd-459b2145405c
