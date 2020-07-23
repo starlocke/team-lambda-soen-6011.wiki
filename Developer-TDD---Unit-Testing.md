@@ -28,7 +28,7 @@ Test Driven Development Testing
 > - Prediction
 > - Experiment
 > - Subject
-- “With TDD, instead of learning things about the world, we’re creating a new world that should conform to our specifications.” 
+- “With TDD, instead of learning things about the world, we’re creating a new world that should confirm to our specifications.” 
 - So, questions are like actual requirements.
 - Thus, **Software Requirements** are related to TDD.
 > - As maintained in prerequisites, requirements are necessary before development.
@@ -41,7 +41,7 @@ Test Driven Development Testing
 > - This area go down to **Test Techniques** and **Software Testing Tools**.
 - Once you know the fault via experiment in terms of test assertion, you can move forward with the requirement/feature for the development.
 - At last, subject is alike code implementation that can be related to **Software Construction**.
-> - Narrow down to **Practical Considerations**, **Construction Technologies**, **Software Construction Tools**.
+> - Cut down to **Practical Considerations**, **Construction Technologies**, **Software Construction Tools**.
 
 Scientific Method | TDD | Software Engineering Area
 ---------------------|-------|---------------------
@@ -104,7 +104,7 @@ Subject|Implementation Code|Software Construction
 > 
 > - Moreover, it helps students as any time feedback for their current progress.
 > 
-> - With continue process, it builds analytical and comprehension skills which are much needed for student growth.
+> - With continuous process, it builds analytical and comprehension skills which are much needed for student growth.
 
 - Industry
 > - Most important, creates a lot of test cases which results in lower defect rates that also save from a big fluctuation in cost estimation.
