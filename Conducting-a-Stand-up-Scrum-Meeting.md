@@ -22,8 +22,24 @@ Conducting a Stand-up scrum meeting
 - Agile Software Development
 
 
-## Rationale for Skill
+## Rationale for Skill  
+- **Keep the meetings on targe**  
+The first step towards an effective Scrum meeting is making sure that the meeting stays on target. In order to do this, the only subjects that should come up during this time are what each individual team member is working on as well as the issues they’re struggling with.
 
+- **Meetings should not be about problem-solving**  
+One important thing to note is that for the daily Scrum meetings to be effective, problems can’t be solved during the meetings. While the third question brings issues to the forefront, these issues may not affect the whole team. As a result, spending an excessive amount of time discussing these issues with everyone is not a productive use of team time.
+
+- **Team members should be prepared ahead of time**  
+As mentioned in the discussion of the three questions, your team members should be able to answer those questions without your prompting. In order for this to happen, you must outline what you expect to hear from your team every day. Once you set those expectations, your team members should come prepared with answers on a daily basis.
+
+- **Make the meetings short**  
+Daily Scrums that run too long aren’t effective. People get distracted, stop listening, and ramble on for far too long. Your team then begins to resent these meetings, and communication breaks down. That’s why limiting your meeting time is so important. The shorter they are, the more likely people are to pay attention and find them necessary.
+
+- **Stand Up Meetings**  
+Some believe that, by forcing everyone to stand during the daily Scrum meeting, the meeting is more likely to stay on target and on time. And let’s be honest, the reasoning is solid. No one wants to stand around for an hour just talking.
+
+- **Make sure the meetings are daily**  
+When you’re running daily Scrum meetings, make sure that they’re just that – daily. This is important for consistent communication between team members about what is and isn’t being accomplished.
 
 ## Roles for Skill
 - **Product Owner**: The person with the product vision
@@ -32,10 +48,14 @@ Conducting a Stand-up scrum meeting
 
 ## Work Related to Skill (Related Activities and Artifacts)
 
-...
+- **Scrum Master**  
+A scrum master is a facilitator for an Agile development team; they are responsible for managing the exchange of information between team members. Scrum is a methodology that allows a team to self-organize and make changes quickly, in accordance with Agile principles.
+
+- **Agile Coach**  
+Agile coaches help train corporate teams on the agile methodology and oversee the development of agile teams to ensure effective outcomes for the organization. They are responsible for guiding teams through the implementation process and are tasked with encouraging workers and leadership to embrace the agile method. The agile coach’s ultimate goal is to arm agile teams with the right knowledge, tools and training so that they’ll be able to use agile to its full potential.
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
-
+[video](https://www.youtube.com/watch?v=2Vt7Ik8Ublw)
 ...
 
 ## Role of Academia or Industry in Cultivating the Skill
