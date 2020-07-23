@@ -55,7 +55,7 @@ A scrum master is a facilitator for an Agile development team; they are responsi
 Agile coaches help train corporate teams on the agile methodology and oversee the development of agile teams to ensure effective outcomes for the organization. They are responsible for guiding teams through the implementation process and are tasked with encouraging workers and leadership to embrace the agile method. The agile coach’s ultimate goal is to arm agile teams with the right knowledge, tools and training so that they’ll be able to use agile to its full potential.
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
-[![ScreenShot](https://i.ytimg.com/vi/2Vt7Ik8Ublw/maxresdefault.jpg)](http://https://www.youtube.com/watch?v=2Vt7Ik8Ublw)
+[![ScreenShot](https://i.ytimg.com/vi/2Vt7Ik8Ublw/maxresdefault.jpg)](https://www.youtube.com/watch?v=2Vt7Ik8Ublw)
 
 ## Role of Academia or Industry in Cultivating the Skill
 
