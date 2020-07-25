@@ -16,7 +16,7 @@ code or markup that defines structure, presentation, etc.<sup>2<sup/>
 
 
 # Rationale for Skill
-## Why Web Accessibility is Important<sup>3<sup/>
+### Why Web Accessibility is Important<sup>3<sup/>
 The Web and Internet in whole is an increasingly important resource in many aspects of our life which includes: education, employment, government, commerce, health care, recreation, and more. It is important that the Web be accessible to everyone in order to provide equal access and equal opportunity to people with disabilities. An accessible Web can help people with disabilities participate more actively in society.
 
 Also an accessible website is often the one of the easiest ways to do business with many people with disabilities, for instance, people who cannot read print material, people who have difficulty going to a physical store or mall, and others. Furthermore, what you do for accessibility overlaps with other best practices such as mobile Web design, usability, and search engine optimization (SEO)
@@ -33,7 +33,7 @@ Another important consideration for organizations is that Web accessibility is r
 # Role of Academia or Industry in Cultivating the Skill
 
 # Tools Supporting the Skill
-## Functional Accessibility Evaluator 2.1
+### Functional Accessibility Evaluator 2.1
 
 The Functional Accessibility Evaluator (FAE) evaluates a website or a single web page based on the W3C Web Content Accessibility Guidelines (WCAG) 2.0 Level A and AA requirements.<sup>4<sup/>
 
