@@ -97,9 +97,9 @@ Since one file can be synced with multiple locations, you can list and manage sy
 
 -   **[https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/1427/An-Overview-of-Requirements-Elicitation.aspx](https://www.modernanalyst.com/Resources/Articles/tabid/115/ID/1427/An-Overview-of-Requirements-Elicitation.aspx)**
     
--   SWEBOK guide
+-  **[https://www.computer.org/education/bodies-of-knowledge/software-engineering](https://www.computer.org/education/bodies-of-knowledge/software-engineering)**
     
 -   **[https://link.springer.com/chapter/10.1007%2F978-3-540-88655-6_10](https://link.springer.com/chapter/10.1007%2F978-3-540-88655-6_10)**
     
 -   **[http://article.sciencepublishinggroup.com/html/10.11648.j.se.20150302.11.html](http://article.sciencepublishinggroup.com/html/10.11648.j.se.20150302.11.html)**
-- [https://stackedit.io/app#](https://stackedit.io/app#)
+- **[https://stackedit.io/app#](https://stackedit.io/app#)**
