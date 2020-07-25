@@ -127,26 +127,80 @@ services like social media platforms.
 
 ## Roles for Skill
 
-- DevOps Developer
+Some of the primary roles for the skill of automating software configuration
+management pipelines include:
+
+- DevSecOps/CICD Developer/Engineer
+- Software Release Developer/Engineer
+
+Generalists may also be tasked with various components of automating SCM to
+some degree:
+
+- Software Developer/Engineer (general-purpose)
+
+Some roles are less likely to be responsible for the automation of a project's
+software configuration management pipelines, but there must certainly be cases
+where it's a core function of their job. These include roles like:
+
+- Software Architect
 - System Administrator
-- Purchaser
-- Evaluator
-- Estimator
-- Architect
-- System Operator
-- Tester
-- Debugger
-- Developer
-- Technical Writer
-- Mentor/Teacher
-- Student
-- Advocate/Evangelist
-- Negotiator
-- Manager
 
 ## Work Related to Skill (Related Activities and Artifacts)
 
-...
+In the course of executing the automation of software configuration management
+pipelines, a large variety of supporting work and skills tend to become necessary.
+Here is an exposition of some typically experienced work for pracitioners of
+SCM automation, with brief additional insights.
+
+- Software Architecture
+  - The SCM Automator need to be assemble together various systems into a smooth,
+    reliable operation. Doing so requires the knowledge, skills and experience to
+    perform a complex degree of software architecture on a daily basis.
+- System Administration
+  - More than merely having knowledge of how to assemble systems together, it is
+    often crucial that the SCM automator has sufficient familiarity with administering
+    systems in the same fashion as a typical IT system administrator.
+- Evaluation
+  - Options between all kinds of things must constantly be evaluated.
+- Purchasing
+  - Making recommendations for purchases tends to come into play when building up
+    the infrastuctures and resources for SCM automation. Sometimes, outright
+    being responsible for the purchase execution occurs; typically in small-businesses.
+- Estimation
+  - Having enough experience with all relevant processes, systems and technical
+    matters to regularly provide reliable estimates is crutial to many aspects of
+    automating an SCM for the other stakeholders.
+- System Operation
+  - Similar in line with "System Administraion" skills, the nuance is subtle and
+    not of great importance.
+- Testing
+  - An SCM automator must continuously test the results of their pipelines,
+    lest something newly introduced by a team member (even himself or herself)
+    cause their pipelines to start failing over too long a period.
+- Developing
+  - It is best practice to produce "infrastructure as code", and so, those who
+    implement SCM automation would be very wise to commit everything they do
+    into code repositories of good reliability. The very nature of automating
+    SCM involves writing a lot of scripts, tools, test, and whatever else is
+    needed to take the burden off team members.
+- Debugging
+  - With software devleopment and testing comes debugging, of course.
+- Technical Writing
+  - Documentation, documentation, documentation!
+  - The skill of being able to produce excellent documentation is of utmost
+    importance when passing on the legacy of the pipelines that have been created.
+- Mentoring/Teaching
+  - Always having a succession plan is a good plan.
+- Studying/Researching
+  - Always be curious.
+- Advocating/Evangelizing
+  - The SCM automation developer/engineer should always be prepared to advocate
+    for novel solutions that would be of benefir to their projects.
+- Negotiating
+  - A life skill. Don't leave home without it.
+- Managing
+  - The whole point of automating SCM is to get a hold on managing software
+    configuration.
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
 
