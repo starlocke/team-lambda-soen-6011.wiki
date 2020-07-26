@@ -115,6 +115,15 @@ A testing strategy recommended by [SISENSE](https://www.sisense.com/blog/rest-ap
    
    If an operation was completed successfully but took an unreasonable amount of time, the test fails.
 
+### Documenting the Endpoints
+ **Roles that usually perform this activity:** 
+  - Software Engineers (across experience levels)
+
+ **Artifacts produced:** 
+  - Comprehensive documentation compliant with the OpenAPI standard which is easily available and accessible to end-users
+
+ This activity is intertwined with the development process and is best done as and when the endpoints are being developed. The documentation enumerates the endpoints of the API, describing requests, responses, status codes of return responses, error messages (and what they mean). In addition to these, when using OpenAPI, a Swagger UI is provided that allows users to interact with the API by filling out form fields for request properties.
+
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
 
 ...
@@ -141,7 +150,7 @@ A testing strategy recommended by [SISENSE](https://www.sisense.com/blog/rest-ap
 
   Often with the development of RESTful APIs, there come numerous development tasks like concatenating files, seeding a database, spinning up a web server etc. 
 
-  For example, when using the NodeJS runtime, _Grunt_ and _Gulp_ prove to be preferred choices.
+  For example, when using the NodeJS runtime, _Grunt_ and _Gulp_ prove to be the preferred choices.
 
   Consider Ruby and the Rails environment, _Rake_ is what is often used.
 
