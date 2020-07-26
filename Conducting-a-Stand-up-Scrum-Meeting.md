@@ -7,7 +7,7 @@ Conducting a Stand-up scrum meeting
 ## Classification of Skill
 - Human Relation Skills: 7  
 - Conceptual Skills: 4  
-![A chart showing the classification mixture for the skill of scrum meeting](https://image-charts.com/chart?chan=1500%2CeaseOutBounce&chco=f57676%7C68cefd&chd=t%3A7%2C4&chdl=Human%20Relation%20Skills%7CConceptual%20Skills&chl=7%7C4&chli=11&chs=500x300&cht=pd&chtt=Classification%20of%20Skill)
+![A chart showing the classification mixture for the skill of scrum meeting](https://image-charts.com/chart?chan=1500%2CeaseOutBounce&chco=f57676%7C68cefd&chd=t%3A7%2C4&chdl=Human%20Relation%20Skills%7CConceptual%20Skills&chl=7%7C4&chli=11&chs=500x300&cht=pd&chtt=Classification%20of%20Skill){:height="50%" width="50%"}
 ## Prerequisites for Skill
 - Understanding of Agile software development methodologies, values, and practices
 - Familiar with Scale Agile Framework (SAFe)
@@ -55,7 +55,8 @@ A scrum master is a facilitator for an Agile development team; they are responsi
 Agile coaches help train corporate teams on the agile methodology and oversee the development of agile teams to ensure effective outcomes for the organization. They are responsible for guiding teams through the implementation process and are tasked with encouraging workers and leadership to embrace the agile method. The agile coach’s ultimate goal is to arm agile teams with the right knowledge, tools and training so that they’ll be able to use agile to its full potential.
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
-[![ScreenShot](https://i.ytimg.com/vi/2Vt7Ik8Ublw/maxresdefault.jpg)](https://www.youtube.com/watch?v=2Vt7Ik8Ublw)
+[![ScreenShot](https://i.ytimg.com/vi/2Vt7Ik8Ublw/maxresdefault.jpg)](https://www.youtube.com/watch?v=2Vt7Ik8Ublw)  
+**Video**: Scrum in under 5 minutes
 
 ## Role of Academia or Industry in Cultivating the Skill
 
