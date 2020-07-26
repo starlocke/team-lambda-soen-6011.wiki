@@ -2,6 +2,10 @@
 
 ## Classification of Skill
 
+ - Technical Skills: 6
+ - Human Relation Skills: 2
+ - Conceptual Skills: 2
+
 ![RESTful API Programming & Design requires a blend of different types of skills](https://image-charts.com/chart?chan=1500%2CeaseOutBounce&chd=a%3A6%2C2%2C2&chf=ps0-0%2Clg%2C45%2Cffeb3b%2C0.2%2Cf443367C%2C1%7Cps0-1%2Clg%2C4%2C8bc34a%2C0.2%2C0096887C%2C1%7Cps0-2%2Clg%2C45%2CEA469E%2C0.2%2C03A9F47C%2C1%7Cps0-3%2Clg%2C45%2C03a9f4%2C0.2%2C03A9F47C%2C1&chl=Technical%7CConceptual%7CHuman&chs=600x400&cht=p&chtt=RESTful%20API%20Programming%20%26%20Design%20-%20Skill%20Classification)
 
 ## Prerequisites for Skill
