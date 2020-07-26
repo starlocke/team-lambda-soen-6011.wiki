@@ -2,7 +2,7 @@
 
 ## Classification of Skill
 
-[A polar area chart showing the classification mixture for the skill of Automation of Software Configuration Management Pipelines](https://image-charts.com/chart?chco=EA469E66%7C03A9F466%7CFFC00C66&chd=a%3A10%2C8%2C10&chdl=Technical%20Skills%7CHuman%20Relations%20Skills%7CConceptual%20Skills&chdls=000000%2C14&chs=640x480&cht=pa&chts=000000%2C32&chtt=Automation%20of%20SCM%20Pipelines&chxr=0%2C0%2C100&chxt=y)
+![RESTful API Programming & Design requires a blend of different types of skills](https://image-charts.com/chart?chan=1500%2CeaseOutBounce&chd=a%3A6%2C2%2C2&chf=ps0-0%2Clg%2C45%2Cffeb3b%2C0.2%2Cf443367C%2C1%7Cps0-1%2Clg%2C4%2C8bc34a%2C0.2%2C0096887C%2C1%7Cps0-2%2Clg%2C45%2CEA469E%2C0.2%2C03A9F47C%2C1%7Cps0-3%2Clg%2C45%2C03a9f4%2C0.2%2C03A9F47C%2C1&chl=Technical%7CConceptual%7CHuman&chs=600x400&cht=p&chtt=RESTful%20API%20Programming%20%26%20Design%20-%20Skill%20Classification)
 
 ## Prerequisites for Skill
 
