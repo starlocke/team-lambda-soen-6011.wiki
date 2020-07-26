@@ -30,7 +30,29 @@ Industry has a plethora of roles and openings that explicitly require a strong u
 
 ## Work Related to Skill (Related Activities and Artifacts)
 
-...
+RESTful API design and programming have several activities spanning a few minutes of time to a few weeks for teams that are actively involved in production. 
+
+###  Designing the Endpoints
+
+**Roles that usually perform this activity:** Technical Lead, Senior Software Engineer, Software Architect
+
+**Artifacts produced:** User Stories that enumerate the endpoints and their respective functionality as well as request/response schema, a Swagger/OpenAPI document with request/response schema definitions and endpoints
+
+In most organizations that have resources represented as data, stored in databases of any type (relational, object-relational, document etc.), there comes a point in time when clients and end-users might want to consume an interface that allows access to this data. If the exposed API is chosen to comply with the REST architectural style, then design is critical as this activity lays the foundations for activities that follow.
+There has been an informal and conventional approach in the industry, to RESTful API design, the conventions of which are listed below:
+ 
+ - Use nouns in URIs to denote resources
+ - Prefer using plural forms of these _resource_ nouns
+ - Let the actions being performed be defined by the HTTP standard
+ - Do not misuse safe and idempotent HTTP methods
+ - Allow the URIs to depict the resource hierarchy
+ - Use API version numbers to represent major releases
+ - Actions that modify resources should return responses that reflect the updated resource representation
+ - Utilize query parameters instead of entirely new endpoints to perform searching, sorting and filtering
+ - In concordance with the underlying stateless HTTP protocol, RESTful APIs should be stateless ie. independent of previous requests
+ - For authorization and authentication, it is scalable to use tokens like JSON Web Tokens alongside OAuth
+ - Use HTTP status codes conforming to [RFC 2616](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html)
+ - Document the API using the OpenAPI standard
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
 
