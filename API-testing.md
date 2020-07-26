@@ -1,14 +1,12 @@
-# [YOUR SKILL NAME]
-
-...
+# API testing
 
 ## Classification of Skill
 
-...
+This is classified as technical skill
 
 ## Prerequisites for Skill
 
-...
+
 
 ## Related Software Engineering Area(s)
 
@@ -46,6 +44,7 @@ I am talking about Patterns (Duda, Hart and Stork, 2001).
 
 ## References
 
-...
+https://www.ontestautomation.com/api-testing-skills-why-you-need-them/
+https://www.katalon.com/resources-center/blog/api-testing-tips/
 
 - Duda, R., Hart, P. and Stork, D., 2001. Pattern Classification. New York: Wiley.
