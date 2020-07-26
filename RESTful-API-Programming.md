@@ -138,7 +138,21 @@ A testing strategy recommended by [SISENSE](https://www.sisense.com/blog/rest-ap
 
 ## Role of Academia or Industry in Cultivating the Skill
 
-...
+The skill of RESTful API programming and design is one that emerges by an amalgamation of other more "atomic" skills which are often cultivated both by academia and industry. While academia provides the initial foundations in schools and universities in core concepts essential to this skill, industry provides a platform to further hone this skill by actually producing software artifacts that are production-ready.
+
+### Role of Academia:
+
+Introductory programming classes offered at schools and universities provide students the requisite foundation in using programming constructs and teach them how to convert logic to code. Courses offered at universities focussed on _Computer Networks, Web Programming, Database Management Systems, and Object-Oriented Design_ serve as a solid pre-requisite to the cultivation of this skill. Higher-level programs and graduate courses also teach the finer aspects of producing high-quality RESTful APIs by introducing notions of good software design, scalable systems, and software quality.
+
+Besides the instructional aspects of academia, it is important to not discount the facet of research that many individuals are actively involved in at universities and research institutions. Research on REST APIs, microservices, and the design of large scale distributed systems has proven to be integral to providing direction every time industry reaches a bottleneck. This skill, thus, at its highest point would involve contributing to research in the same or related field.
+
+### Role of Industry:
+
+Industry plays a rather different role by allowing engineers across experience levels to work on REST APIs (since this happens to be the skill under consideration) in an often domain-specific setting. For instance, consider a company that sources location and map data to end-users, engineers working on such a system will be developing APIs specific to the domain of geospatial data. This conceives a new dimension to the skill by taking the _raw_ skill of programming RESTful APIs to a more wholesome skill of programming and designing RESTful APIs specific to a particular application context (which is the intersection of domain knowledge areas and technical knowledge areas).
+
+The cultivation of this skill to deliver an artifact that is complete, in the sense that it allows for the artifact to be usable by a user by simply making a request to the API, is what can be honed in industry. This is true because the primary deliverable at the end of an industrial-grade software engineering effort is most likely one artifact composed of many smaller sub-units. 
+
+Most importantly, industry provides a hands-on approach to the cultivation of this skill. It also provides individuals an opportunity to expose themselves to many technologies that solve either the same or different problems.
 
 ## Tools Supporting the Skill
 
