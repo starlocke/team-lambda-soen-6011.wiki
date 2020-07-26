@@ -14,7 +14,11 @@ Technical
 
 ## Related Software Engineering Area(s)
 
-...
+ - Software Documentation
+ - Software Testing
+ - Software Design
+ - Software Construction
+ - Agile Software Project Management
 
 ## Rationale for Skill
 
