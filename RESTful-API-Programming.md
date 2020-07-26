@@ -30,15 +30,20 @@ Industry has a plethora of roles and openings that explicitly require a strong u
 
 ## Work Related to Skill (Related Activities and Artifacts)
 
-RESTful API design and programming have several activities spanning a few minutes of time to a few weeks for teams that are actively involved in production. 
+RESTful API design and programming have several activities spanning a few minutes of time to a few weeks for teams that are actively involved in the production of these APIs. 
 
 ###  Designing the Endpoints
 
-**Roles that usually perform this activity:** Technical Lead, Senior Software Engineer, Software Architect
+**Roles that usually perform this activity:** 
+  - Technical Lead
+  - Senior Software Engineer
+  - Software Architect
 
-**Artifacts produced:** User Stories that enumerate the endpoints and their respective functionality as well as request/response schema, a Swagger/OpenAPI document with request/response schema definitions and endpoints
+**Artifacts produced:** 
+  - User Stories that enumerate the endpoints and their respective functionality as well as request/response schema
+  - A Swagger/OpenAPI document with request/response schema definitions and endpoints albeit without API interactivity
 
-In most organizations that have resources represented as data, stored in databases of any type (relational, object-relational, document etc.), there comes a point in time when clients and end-users might want to consume an interface that allows access to this data. If the exposed API is chosen to comply with the REST architectural style, then design is critical as this activity lays the foundations for activities that follow.
+In most organizations that have resources represented as data, stored in databases of any type (relational, object-relational, document, etc.), there comes a point in time when clients and end-users might want to consume an interface that allows access to this data. If the exposed API is chosen to comply with the REST architectural style, then the design is critical as this activity lays the foundations for activities that follow.
 
 There have been conventions that have been prescriptive to RESTful API design, some of which are listed below:
  
@@ -54,6 +59,28 @@ There have been conventions that have been prescriptive to RESTful API design, s
  - For authorization and authentication, it is scalable to use tokens like JSON Web Tokens alongside OAuth
  - Use HTTP status codes conforming to [RFC 2616](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html)
  - Document the API using the OpenAPI standard
+
+### Developing the Endpoints
+ **Roles that usually perform this activity:** 
+  - Software Engineers (across experience levels)
+
+ **Artifacts produced:** 
+  - Incrementally through a series of steps, endpoints of the API are created until the final deliverable, the API itself is developed
+  - If Test-driven Development is followed, the development process also yields unit tests and feature or acceptance tests
+
+When the specification and design of the endpoints for the required REST API are ready, the engineering team can move forward to implement the design in code. It must be noted that there is a critical step in choosing a technology for this purpose. There have been numerous frameworks that ease the development of REST APIs without having to deal with low-level details such as marshaling and un-marshaling requests and responses. 
+
+Some popular frameworks that facilitate REST API development -
+ - ExpressJS (based on the NodeJS runtime)
+ - Gin (uses the Go programming language)
+ - Ruby on Rails - which now since v5.2 has an `--api-only` flag to create view-less RESTful applications
+ - JAX-RS (uses Java)
+ - Liberator (uses Clojure, a functional programming language)
+
+After making this intermediate technology choice, the engineers can proceed with creating these endpoints. It is assumed by this article and will not be elaborated that the database design and implementation are robust and scalable. Using one database type over another is rarely a problem unless the application domain is inherently suited to specific engines because there is normally a mapping tool or library that handles the mapping between intrinsically incompatible types. _AllegroGraph_, a graph database, is a good fit for geospatial data.
+While most of these frameworks come with Object-Relational (or) Object-Document Mapping baked-in, it is possible that the occasional custom, 100-line long query might be required which would need to be passed directly to the database management system to process. In such cases, only the mapping from the relational record (or) document back to object or structural entity would be required from the mapping library.
+
+In order for an authentication and authorization standard to be utilized by the API (as suggested by the design activity), libraries that abstract the detail of creating JSON Web Tokens and interacting with intra-organization or external identity servers prove to be a good option. This way, engineers working on the API only need to call a method validating the token supplied by the user before proceeding to take action on a request. It is also an implicit requirement that when there an authentication and authorization standard followed, that there must be an endpoint on the API to retrieve a token when provided acceptable credentials.
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
 
