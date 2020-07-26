@@ -175,7 +175,6 @@ A testing strategy recommended by [SISENSE](https://www.sisense.com/blog/rest-ap
 ### 8/10
 
 **Reasons for this self-assigned score:**
-
 I have worked in the capacity of a software engineer with most of my tasks centred around the development of RESTful APIs for about one and a half years. In this time, I've worked through the previously mentioned activities and have been actively involved in the production of the aforementioned artifacts. Given that I've worked through a transition process to break a monolith into microservices to enhance maintainability and separation of concerns as prescribed by the concepts of Service-Oriented Architecture, I've also observed the benefits that come with the use of lighter RESTful APIs instead of highly coupled monoliths.
 
 Nevertheless, it is a long way before I can deem myself an expert and in the context of today's ever so rapidly evolving software engineering world where problems are solved nearly as fast as they are created, it has become imperative that I, as a software engineer, adapt to these evolutions.
