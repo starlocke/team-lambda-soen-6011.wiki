@@ -22,7 +22,7 @@ Technical
 
 ## Roles for Skill
 
-Industry has a plethora of roles and openings that explicitly require a strong understanding and ability to write software that utilizes REST:
+The industry has a plethora of roles and openings that explicitly require a strong understanding and ability to write software that utilizes REST:
 
 * Backend (or) Server-side Engineer
 * Web API Developer
@@ -40,6 +40,7 @@ RESTful API design and programming have several activities spanning a few minute
   - Software Architect
 
 **Artifacts produced:** 
+  - Most importantly, an API contract
   - User Stories that enumerate the endpoints and their respective functionality as well as request/response schema
   - A Swagger/OpenAPI document with request/response schema definitions and endpoints albeit without API interactivity
 
@@ -81,6 +82,38 @@ After making this intermediate technology choice, the engineers can proceed with
 While most of these frameworks come with Object-Relational (or) Object-Document Mapping baked-in, it is possible that the occasional custom, 100-line long query might be required which would need to be passed directly to the database management system to process. In such cases, only the mapping from the relational record (or) document back to object or structural entity would be required from the mapping library.
 
 In order for an authentication and authorization standard to be utilized by the API (as suggested by the design activity), libraries that abstract the detail of creating JSON Web Tokens and interacting with intra-organization or external identity servers prove to be a good option. This way, engineers working on the API only need to call a method validating the token supplied by the user before proceeding to take action on a request. It is also an implicit requirement that when there an authentication and authorization standard followed, that there must be an endpoint on the API to retrieve a token when provided acceptable credentials.
+
+### Testing the endpoints
+ **Roles that usually perform this activity:** 
+  - Quality Assurance Engineers (across experience levels)
+  - Software Development Engineer in Test (SDET) 
+
+ **Artifacts produced:** 
+  - A fully-fledged test suite
+
+Although often categorized as a whole skill discipline in itself, testing forms an important part of RESTful API development. Not only does it validate that the API works as expected but also ensures that it fulfills the specification described in the API contract and end-user workflows. It is common for applications without visual user interfaces to not have feature and integration tests but it is prescribed because an end-user using the API, in order to perform an action may be required to go sequentially through a series of requests to multiple endpoints before acquiring the expected composite response.
+
+A testing strategy recommended by [SISENSE](https://www.sisense.com/blog/rest-api-testing-strategy-what-exactly-should-you-test/):
+
+ - Verify correct HTTP status code. 
+
+   For example, creating a resource should return `201 CREATED` and unauthorized requests should return `403 FORBIDDEN`, etc.
+
+ - Verify response payload. 
+ 
+   Check valid JSON body and correct field names, types, and values — including in error responses.
+
+ - Verify response headers. 
+ 
+   HTTP server headers have implications on both security and performance.
+
+ - Verify correct application state. 
+  
+   This is optional and applies mainly to manual testing, or when a UI or another interface can be easily inspected.  
+
+ - Verify basic performance sanity. 
+   
+   If an operation was completed successfully but took an unreasonable amount of time, the test fails.
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
 
