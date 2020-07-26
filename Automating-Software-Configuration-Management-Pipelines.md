@@ -212,12 +212,32 @@ SCM automation, with brief additional insights.
 
 ## Tools Supporting the Skill
 
-...
+There are many tools that contribute towards software configuration management,
+from low-tech things all the way to complex hardware-software systems and processes.
+
+In the low-tech realm, simple things such sticky notes would be legitimate tools
+for keep track of certain goals, tasks, targets, or whatever else might be needed.
+The humble sticky note is even commonly used in agile methodologies during
+various ceremonies and activities - notably in Kanban boards.
+
+For the sake of brevity, this article will go into more detail about just a few
+of the higher level tools that feature prominently at the heart of the automation
+of software configuration management.
 
 ### Code Repositories
 
+Code repositories are likely the most crucial component of any automated SCM
+system. They commonly provide the essential solution for keep track of history
+and multiple versions of a software project. In formal projects, it is of the
+utmost importance to be able to store the project's history, share that amongst
+collaborators, and be able to work on any particular commit as a starting
+point. The automated computer systems that operate in continuous integration
+and continuous deployment rely o **(work in progress!!)**
+
 - Git
 - Subversion (SVN)
+- Mercurial
+- Perforce
 
 ### Automation of SCM
 
