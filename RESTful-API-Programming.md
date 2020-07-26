@@ -39,7 +39,8 @@ RESTful API design and programming have several activities spanning a few minute
 **Artifacts produced:** User Stories that enumerate the endpoints and their respective functionality as well as request/response schema, a Swagger/OpenAPI document with request/response schema definitions and endpoints
 
 In most organizations that have resources represented as data, stored in databases of any type (relational, object-relational, document etc.), there comes a point in time when clients and end-users might want to consume an interface that allows access to this data. If the exposed API is chosen to comply with the REST architectural style, then design is critical as this activity lays the foundations for activities that follow.
-There has been an informal and conventional approach in the industry, to RESTful API design, the conventions of which are listed below:
+
+There have been conventions that have been prescriptive to RESTful API design, some of which are listed below:
  
  - Use nouns in URIs to denote resources
  - Prefer using plural forms of these _resource_ nouns
