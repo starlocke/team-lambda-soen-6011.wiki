@@ -111,7 +111,11 @@ Also, what is returned from API is relative simple, unlike web pages which conta
     - Van be run on Mac, Windows, Linux & Chrome Apps
     - Has a bunch of integrations like support for Swagger & RAML formats
     - Doesn't require learning a new language
-    - Enable users to easily share the knowledge with the team as they can package up all the requests and expected responses, then send to their colleagues
+    - Enable users to easily share the knowledge with the team as they can package up all the requests and expected responses, then send to their colleagues<br>
+(Top 5 free API testing tools (New & updated tools))
+
+- Soap UI
+  - SoapUI is a headless functional testing tool dedicated to API testing, allowing users to test REST, SOAP APIs, and Web Services easily. SoapUI users can get the full source and build the preferred features. SoapUI key abilities include:
 
 
 <br>
