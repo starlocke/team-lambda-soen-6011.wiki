@@ -128,9 +128,12 @@ Also, what is returned from API is relative simple, unlike web pages which conta
 
 ## Skill Self-Assessment (My Skill Score (1 – 10) and Reasons for Self-Assigned Score)
 
-...
+<br>
 
-I am talking about Patterns (Duda, Hart and Stork, 2001).
+7.<br>
+The code coverage I am able to achieve is around 70% - 80% during most of my projects
+
+<br>
 
 ## References
 
