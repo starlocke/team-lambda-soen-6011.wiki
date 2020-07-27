@@ -103,5 +103,8 @@ I am talking about Patterns (Duda, Hart and Stork, 2001).
 ## References
 
 [1]API testing skills: Why you need them. (2014, July 17). On Test Automation. https://www.ontestautomation.com/api-testing-skills-why-you-need-them/<br>
+<br>
 [2]10 API Testing Tips for Beginners (SOAP & REST): Complete Guide. (2020, January 10). Retrieved from https://www.katalon.com/resources-center/blog/api-testing-tips/<br>
+<br>
 [3]“Introduction to API Testing with Real-Life Examples.” Test Automation Resources, 22 Oct. 2018, testautomationresources.com/api-testing/introduction-api-testing-examples/.<br>
+<br>
