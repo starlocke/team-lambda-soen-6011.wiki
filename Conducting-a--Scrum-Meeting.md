@@ -7,8 +7,6 @@ categories: ['Software Engineer management']
 date: '2020-07-26'
 ---
 
-## Name of Skill
-- Conducting a scrum meeting  
 The daily Scrum meeting, also known as the daily stand-up, is the daily meeting where your software development team gathers to provide project status updates about what has been done, what needs to be done, and where there are issues.  
 <div align=center><img src="https://blog.gotomeeting.com/wp-content/uploads/sites/8/2018/02/stand-up-meeting.jpg" width="50%" height="50%"></div>
 
