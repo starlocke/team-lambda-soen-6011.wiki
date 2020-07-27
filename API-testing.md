@@ -57,6 +57,8 @@ Also, what is returned from API is relative simple, unlike web pages which conta
 
 ## Work Related to Skill (Related Activities and Artifacts)
 
+<br>
+
 - Understand requirements, review api definition and many other details
 - Decide testing strategy, there might be performance and security requirements as well. Design testing use cases according to these requirements
 - Review the testing strategy and testing use cases with other stake holders
@@ -67,6 +69,7 @@ Also, what is returned from API is relative simple, unlike web pages which conta
 - Integrate automated api testing into build process
 - If api definitions have changes, update test cases accordingly
 
+<br>
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
 
