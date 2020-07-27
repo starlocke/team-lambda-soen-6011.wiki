@@ -16,12 +16,14 @@ This is classified as technical skill<br>
 ## Prerequisites for Skill
 
 <br>
+
 * understand the logic interaction among systems or different components
-* understand the I/O of interfaces
+* understand the I/O of interfaces<br
 * understand basic networking protocols, including data transfer mechanism, three hand shakes, HTTP request and response format, status code, URL definition
 * know commonly used API testing tools, such as jmeter, postman, soapUI
 * know basic database query
 * understand commonly used data types such as char, string, int
+
 <br>
 
 ## Related Software Engineering Area(s)
