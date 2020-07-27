@@ -73,7 +73,18 @@ Also, what is returned from API is relative simple, unlike web pages which conta
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
 
-...
+<br>
+
+- Example 1
+  - You go to a restaurant you sit at your table and you choose that you need ABC. You will have your waiter coming up and taking a note of what you want. You tell him that you want ABC. So, you are requesting ABC, the waiter responds back with ABC he gets in the kitchen and serves you the food. In this case, who is your interface in between you and the kitchen is your waiter. It’s his responsibility to carry the request from you to the kitchen, make sure it’s getting done, and you know once it is ready he gets back to you as a response.(Introduction to API Testing with Real-life Examples)
+
+- Example 2
+  - Kayak is the biggest online site for booking tickets. You enter your destination, once you select dates and click on search, what you get back are the results from different airlines. How is Kayak communicating with all these airlines? There must be some ways that these airlines are actually exposing some level of information to Kayak. That’s all the talking, it’s through API’s.(Introduction to API Testing with Real-life Examples)
+
+- Example 3
+  - Now open UBER and see. Once the site is loaded, it gives you an ability to log in or continue with Facebook and Google. In this case, Google and Facebook are also exposing some level of users’ information. There is an agreement between UBER and Google/Facebook that has already happened. That’s the reason it is letting you sign up with Google/ Facebook.(Introduction to API Testing with Real-life Examples)
+
+<br>
 
 ## Role of Academia or Industry in Cultivating the Skill
 
