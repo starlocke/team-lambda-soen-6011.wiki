@@ -28,15 +28,23 @@ This is classified as technical skill<br>
 
 ## Related Software Engineering Area(s)
 
+<br>
+
 * Software Design
 * Software Construction
 * Software Maintenance
 * Software Engineering Process
 * Software Quality
 
+<br>
+
 ## Rationale for Skill
 
-
+<br>
+API is used to retrieve and manipulate resources, and in most systems or products, recourses are usually the core of the products, for example the core resource of WhatsApp is contact relation and chat history etc, thus its necessary to test on resources.<br>
+<br>
+Also, what is returned from API is relative simple, unlike web pages which contain complex, unstable, and variable UI stuffs. API testing has less noise thus its easier to perform.<br>
+<br>
 
 ## Roles for Skill
 
