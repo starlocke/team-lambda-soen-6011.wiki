@@ -8,4 +8,4 @@
 |     Hao Zhang     	|  Software Engineering Management  	| [Using Kanban system to achieve agile development and improve team development efficiency](Conducting-a-Stand-up-Scrum-Meeting)                                                                	|
 |    Manish Yadav   	|          Software Design              | Accessibility testing*                                                                                                                                                     	|
 
-* claimed to be "ok'd by professor during lecture" as qualifying as a skill.
+\* claimed to be "ok'd by professor during lecture" as qualifying as a skill.
