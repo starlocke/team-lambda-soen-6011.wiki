@@ -48,11 +48,25 @@ Also, what is returned from API is relative simple, unlike web pages which conta
 
 ## Roles for Skill
 
-...
+<br>
+
+* Software test engineer
+* Software developer
+
+<br>
 
 ## Work Related to Skill (Related Activities and Artifacts)
 
-...
+- Understand requirements, review api definition and many other details
+- Decide testing strategy, there might be performance and security requirements as well. Design testing use cases according to these requirements
+- Review the testing strategy and testing use cases with other stake holders
+- Prepare testing data, testing tool and test cases
+- Execute testing, report bugs
+- Re-test on bug fixes
+- Publish test reports, analysis and classify bugs
+- Integrate automated api testing into build process
+- If api definitions have changes, update test cases accordingly
+
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
 
