@@ -1,6 +1,6 @@
 
 ---
-slug: "/skills/Software-engineering-management/Conducting-a-scrum-meeting"
+slug: "/skills/software-engineering-management/Conducting-a-scrum-meeting"
 title: 'Conducting a Scrum Meeting'
 author: 'Hao Zhang'
 categories: ['Software Engineering management']
