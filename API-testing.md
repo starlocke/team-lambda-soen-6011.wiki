@@ -101,7 +101,20 @@ Also, what is returned from API is relative simple, unlike web pages which conta
 
 ## Tools Supporting the Skill
 
-...
+<br>
+
+- POSTMAN
+  - Being originally a Chrome browser plugin, Postman now extends its solution with the native version for both Mac and Windows. Postman is a good choice for API testing for those who don’t want to deal with coding in an integrated development environment using the same language as the developers.
+    - Easy-to-use REST client
+    - A rich interface which makes it easy to use
+    - Can be used for both automated and exploratory testing
+    - Van be run on Mac, Windows, Linux & Chrome Apps
+    - Has a bunch of integrations like support for Swagger & RAML formats
+    - Doesn't require learning a new language
+    - Enable users to easily share the knowledge with the team as they can package up all the requests and expected responses, then send to their colleagues
+
+
+<br>
 
 ## Skill Self-Assessment (My Skill Score (1 – 10) and Reasons for Self-Assigned Score)
 
