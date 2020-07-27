@@ -1,9 +1,9 @@
 
 <center>
 
-title | author | categories | date
------ | ------ | ---------- | ----
-Conducting a Scrum Meeting | Hao Zhang | Software Engineer management | 2020-07-26
+slug | title | author | categories | date
+---- | ----- | ------ | ---------- | ----
+/skills/computing-foundations/Conducting-scrum-meeting | Conducting a Scrum Meeting | Hao Zhang | Software Engineer management | 2020-07-26
 
 </center>  
 
