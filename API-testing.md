@@ -140,5 +140,5 @@ I am talking about Patterns (Duda, Hart and Stork, 2001).
 <br>
 [3]“Introduction to API Testing with Real-Life Examples.” Test Automation Resources, 22 Oct. 2018, https://www.testautomationresources.com/api-testing/introduction-api-testing-examples/.<br>
 <br>
-Top 5 free API testing tools (New & updated tools) | Katalon studio. (2020, July 20). Katalon Solution. https://www.katalon.com/resources-center/blog/top-5-free-api-testing-tools/
+[4]Top 5 free API testing tools (New & updated tools) | Katalon studio. (2020, July 20). Katalon Solution. https://www.katalon.com/resources-center/blog/top-5-free-api-testing-tools/<br>
 <br>
