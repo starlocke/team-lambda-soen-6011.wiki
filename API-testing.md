@@ -106,5 +106,5 @@ I am talking about Patterns (Duda, Hart and Stork, 2001).
 <br>
 [2]10 API Testing Tips for Beginners (SOAP & REST): Complete Guide. (2020, January 10). Retrieved from https://www.katalon.com/resources-center/blog/api-testing-tips/<br>
 <br>
-[3]“Introduction to API Testing with Real-Life Examples.” Test Automation Resources, 22 Oct. 2018, testautomationresources.com/api-testing/introduction-api-testing-examples/.<br>
+[3]“Introduction to API Testing with Real-Life Examples.” Test Automation Resources, 22 Oct. 2018, https://www.testautomationresources.com/api-testing/introduction-api-testing-examples/.<br>
 <br>
