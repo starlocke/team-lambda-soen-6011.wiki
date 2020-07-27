@@ -116,7 +116,13 @@ Also, what is returned from API is relative simple, unlike web pages which conta
 
 - Soap UI
   - SoapUI is a headless functional testing tool dedicated to API testing, allowing users to test REST, SOAP APIs, and Web Services easily. SoapUI users can get the full source and build the preferred features. SoapUI key abilities include:
-
+    - Create test quickly and easily with Drag-and-drop, Point-and-click
+    - Reusability of Scripts: load tests and security scans can be reused for functional test cases in just several steps
+    - Create custom code using Groovy
+    - Powerful data-driven testing: Data is loaded from files, databases and Excel files to simulate how consumers interact with the APIs
+    - Support native CI/CD integrations, asynchronous testing
+    - Other advanced features, such as an assertion wizard for Xpath, a form editor, and SQL query builder<br>
+(Top 5 free API testing tools (New & updated tools))
 
 <br>
 
@@ -133,4 +139,6 @@ I am talking about Patterns (Duda, Hart and Stork, 2001).
 [2]10 API Testing Tips for Beginners (SOAP & REST): Complete Guide. (2020, January 10). Retrieved from https://www.katalon.com/resources-center/blog/api-testing-tips/<br>
 <br>
 [3]“Introduction to API Testing with Real-Life Examples.” Test Automation Resources, 22 Oct. 2018, https://www.testautomationresources.com/api-testing/introduction-api-testing-examples/.<br>
+<br>
+Top 5 free API testing tools (New & updated tools) | Katalon studio. (2020, July 20). Katalon Solution. https://www.katalon.com/resources-center/blog/top-5-free-api-testing-tools/
 <br>
