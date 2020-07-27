@@ -88,7 +88,16 @@ Also, what is returned from API is relative simple, unlike web pages which conta
 
 ## Role of Academia or Industry in Cultivating the Skill
 
-...
+<br>
+
+- Academia
+  - API testing are not so often discussed in academic courses. But the term "API" is. We learn fundamental concepts that's helping this skill at schools such as networking protocols, data transfer, programming languages, and the most importantly, problem solving and solution design thinking
+
+- Industry
+  - API is used everywhere in software industry. Experience in industry helps this skill grow better towards practical implementation because people start to learn and understand real business layer and logic. At school api are usually in form of client-server entry point, but in real industry there are multiple application of api. This will bring more in-depth understanding of this skill to people in software industry.
+
+<br>
+
 
 ## Tools Supporting the Skill
 
