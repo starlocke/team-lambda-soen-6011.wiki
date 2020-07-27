@@ -6,11 +6,13 @@ API is abbreviation for Application Programming Interface. It supports communica
 <br>
 API testing is used to make sure the interactions among systems are going correctly, stably, and smoothly. It simulates client side, and send HTTP requests to server side. After receiving a response, the fake client side assures the formate and the content of the response is as expected.<br>
 <br>
+
 ## Classification of Skill
 
 <br>
 This is classified as technical skill<br>
 <br>
+
 ## Prerequisites for Skill
 
 <br>
@@ -21,6 +23,7 @@ This is classified as technical skill<br>
 * know basic database query
 * understand commonly used data types such as char, string, int
 <br>
+
 ## Related Software Engineering Area(s)
 
 
