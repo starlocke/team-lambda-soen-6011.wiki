@@ -4,7 +4,7 @@
 Before we talk about API testing, lets ask ourselves, what is API?<br>
 API is abbreviation for Application Programming Interface. It supports communication and data transfer between two independent software systems. A software system which implements api includes functions or sub program what can be executed by other software systems<br>
 <br>
-API testing is used to make sure the interactions among systems are going correctly, stably, and smoothly. It simulates client side, and send HTTP requests to server side. After receiving a response, the fake client side assures the formate and the content of the response is as expected.<br>
+API testing is a sub area of software testing, is used to make sure the interactions among systems are going correctly, stably, and smoothly. It simulates client side, and send HTTP requests to server side. After receiving a response, the fake client side assures the formate and the content of the response is as expected.<br>
 <br>
 
 ## Classification of Skill
@@ -28,11 +28,15 @@ This is classified as technical skill<br>
 
 ## Related Software Engineering Area(s)
 
-
+* Software Design
+* Software Construction
+* Software Maintenance
+* Software Engineering Process
+* Software Quality
 
 ## Rationale for Skill
 
-...
+
 
 ## Roles for Skill
 
