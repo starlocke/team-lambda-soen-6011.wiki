@@ -2,16 +2,16 @@ Meeting Minutes 2020.08.08
 
 Attendance:
 
-Victor
-Warren
-Manish
-Chirag
-Hao
-Xiyun
+- Victor
+- Warren
+- Manish
+- Chirag
+- Hao
+- Xiyun
 
 Absent:
 
-Hardik
+- Hardik
 
 - - - - -
 
@@ -93,4 +93,53 @@ Xiyun: 90% done.
 - Choosing new technology for the project and how to improve our skills on that.
 - We learned about different pros and cons of different communication tools
 - Summer Courses require a much stricter time management than Fall or Winter courses.
+- The practice of Separation of Concerns between CONTENT, LAYOUT, and XXX is a good thing
+
+
+
+# Missing Requirements
+
+## Presentation Deliverable/Submittable Document
+
+Responsible: 
+
+Chirag
+
+Content:
+
+- Create a PowerPoint, or whatever you like
+
+
+## Packaging of Deliverable Source Code (D1)
+
+Responsible: 
+
+- Warren
+
+Contents:
+
+- Subdir A: Clone "master" locally. Use Gatsby to "Build". Drop all the "node_modules" stuff.
+- Subdir B: Add the reference to associated documentation. -- just a hyperlink is acceptable
+- Subdir C: Test Results
+- Zip it all up, including the ".git"
+
+## UML / CRC Cards
+
+Responsible: 
+
+- Hao
+
+## Testable Website
+
+Accessbility?!
+
+Responsible: 
+
+- Hardik, Xiyun
+
+Task:
+
+- Write some tests! Have them work in TravisCI to "block" bad things (ex: badly formatted content)
+- Everyone with ideas about what to test shall submit ideas to Discoard's #testing channel :)
+
 
