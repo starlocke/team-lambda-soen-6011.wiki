@@ -82,7 +82,7 @@ Xiyun: 90% done.
 - Translate content
 - Feedback form
 - Wikipedia style "Everyone may edit" -- implies risks and their mitigations
-
+- Author biographies
 
 ## Lessons Learned
 
