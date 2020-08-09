@@ -223,4 +223,32 @@ Nevertheless, it is a long way before I can deem myself an expert and in the con
 
 ## References
 
-...
+1. Hilbert, M. and Lopez, P., 2011. The World's Technological Capacity to Store, Communicate, and Compute Information. Science, 332(6025), pp.60-65.
+
+2. Dingsøyr, T., Nerur, S., Balijepally, V. and Moe, N., 2012. A decade of agile methodologies: Towards explaining agile software development. Journal of Systems and Software, 85(6), pp.1213-1221.
+
+3. Cs.lmu.edu. 2020. Paradigms. [online] Available at: <https://cs.lmu.edu/~ray/notes/paradigms/> [Accessed 9 August 2020].
+
+4. martinfowler.com. 2020. Richardson Maturity Model. [online] Available at: <https://martinfowler.com/articles/richardsonMaturityModel.html> [Accessed 9 August 2020].
+
+5. The ReadMe Blog. 2020. The History Of REST Apis. [online] Available at: <https://blog.readme.com/the-history-of-rest-apis/> [Accessed 9 August 2020].
+
+6. Documenting APIs. 2020. Documenting Apis: A Guide For Technical Writers And Engineers. [online] Available at: <https://idratherbewriting.com/learnapidoc/> [Accessed 9 August 2020].
+
+7. Karl, Z., vahab, r., Hegde, H., Gentile, V., Wilson, S., Johnson, E., Ali, A., Godse, P., Kobbanna, S., Kumar, P., Brihan, S. and Patil, S., 2020. REST Architectural Constraints - REST API Tutorial. [online] Restfulapi.net. Available at: <https://restfulapi.net/rest-architectural-constraints/> [Accessed 9 August 2020].
+
+8. Fielding, R., 2020. Fielding Dissertation: CHAPTER 5: Representational State Transfer (REST). [online] Ics.uci.edu. Available at: <https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm> [Accessed 9 August 2020].
+
+9. Sisense. 2020. REST API Testing Strategy: What Exactly Should You Test? L Sisense. [online] Available at: <https://www.sisense.com/blog/rest-api-testing-strategy-what-exactly-should-you-test/> [Accessed 9 August 2020].
+
+10. W3.org. 2020. HTTP/1.1: Status Code Definitions. [online] Available at: <https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html> [Accessed 9 August 2020].
+
+11. Wittern, E., Ying, A., Zheng, Y., Laredo, J., Dolby, J., Young, C. and Slominski, A., 2020. Opportunities In Software Engineering Research For Web API Consumption. [online] Arxiv.org. Available at: <https://arxiv.org/pdf/1705.06586.pdf> [Accessed 9 August 2020].
+
+12. Escobar, D., Cardenas, D., Amarillo, R., Castro, E., Garces, K., Parra, C. and Casallas, R., 2016. Towards the understanding and evolution of monolithic applications as microservices. 2016 XLII Latin American Computing Conference (CLEI),.
+
+13. Lane, K., 2020. API Evangelist | What Is An API Contract?. [online] API Evangelist. Available at: <https://apievangelist.com/2019/07/15/what-is-an-api-contract/> [Accessed 9 August 2020].
+
+14. Medium. 2020. REST: Good Practices For API Design. [online] Available at: <https://medium.com/hashmapinc/rest-good-practices-for-api-design-881439796dc9> [Accessed 9 August 2020].
+
+15. En.wikipedia.org. 2020. Dreyfus Model Of Skill Acquisition. [online] Available at: <https://en.wikipedia.org/wiki/Dreyfus_model_of_skill_acquisition> [Accessed 9 August 2020].
