@@ -54,6 +54,8 @@ REST defines some essential components and constraints that are summarized below
 
 Despite its simplicity in definition, this RESTful architectural style that constrains the applications using it to use a _uniform interface_ where verbs (`GET`, `POST`, `PUT`, `PATCH` etc.) act on data resources in a clearly defined way, has been the basis for a large number of well-scaled and highly available APIs. Popular applications that have used this RESTful architectural style include Stripe, Twilio, Uber among many others.
 
+![growth of public APIs over time](https://sestopia.s3.amazonaws.com/public_api_growth.png)
+
 Evidently, the skill of both RESTful API programming and design has evolved to become an important part of any software engineer's skill-set, given the number of enterprises using decomposed REST APIs to provide access to their data resources both to clients as well as to other services and APIs within their organizations.
 
 ## Roles for Skill
