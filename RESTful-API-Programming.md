@@ -166,7 +166,7 @@ A testing strategy recommended by SISENSE[12]:
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
 
-...
+<iframe width="560" height="315" src="https://www.youtube.com/embed/7YcW25PHnAA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
 ## Role of Academia or Industry in Cultivating the Skill
 
