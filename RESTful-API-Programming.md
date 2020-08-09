@@ -1,5 +1,7 @@
 # RESTful API Programming
 
+The exponential growth of data that has come with the onset of _The Information Age_ has created an ever-widening problem space that converges to a few key questions out of which the one of interest to this article is - how can this data be accessed over an inter-network like the Internet? RESTful APIs have emerged from the corresponding solution space as a popular and scalable answer. The skill of programming and designing RESTful APIs therewith has become an integral skill for a software engineer.
+
 ## Classification of Skill
 
  - Technical Skills: 6
@@ -26,7 +28,33 @@
 
 ## Rationale for Skill
 
-...
+Distributed systems comprising numerous specialized components, each designated to perform a specific function, have become ubiquitous owing to developments in information and communication technology, specifically those relating to the Internet. Application layer protocols such as HTTP (HyperText Transfer Protocol) have been enablers for web applications to become increasingly feature-rich when used in association with client (user-agent) technologies such as AJAX (Asynchronous JavaScript and XML). Such applications are characterized by their performance and high levels of user interactivity. In order to facilitate this functionality, it is paramount to reduce the size of payloads and data that flows between these specialized and distributed components. 
+
+### The Traditional Approach of Developing Web Applications
+
+For long and till today, most web applications have been developed as monoliths with the data layer (a database system), a business logic layer and a view layer, all part of the same codebase and even deployed on a single web server (which may be vertically or horizontally scaled, nevertheless). This approach works well when the complexity of the application doesn't hinder scaling as site traffic grows. Besides, there has been a more pertinent problem of software engineering teams finding it increasingly hard to onboard new engineers because it is often the case that a change in a part of the codebase may require many cascading changes in other parts - a paragon of high coupling. As prescribed by the wealth of software engineering literature available, high coupling is problematic and should be avoided.
+
+### Decomposition - A Key Driver of Scalable Web Application Architecture
+
+Consequently, engineering teams began decomposing web applications to usher in an era of more decentralized and clearly separated services. This allowed for both decentralized development and release processes. While the initial days of this transition employed SOAP (Simple Object Access Protocol) with XML (eXtensible Markup Language) as the data interchange standard, it was replaced soon with REST (Representational State Transfer) which was commonly utilized with lighter JSON (JavaScript Object Notation) payloads. It is important to mention that REST does not insist on the use of JSON. Instead, it allows for any universally accepted data interchange standard.
+
+### REST APIs versus Web Services
+
+While user-agents and web browser technology developments have been largely responsible for the popularity of REST APIs, a REST API is ultimately an API (Application Programming Interface) and not a web service because APIs by definition are a set of protocols that govern the communication between applications, in general; a web service is an application that very specifically communicates over the world-wide-web (which uses HTTP) with another application to exchange data resources. The difference between the two terms is elucidated when the fact that REST is protocol-agnostic becomes clear from its specification in Chapter 5 of Roy Fielding's dissertation.
+
+### REST in a nutshell
+
+REST defines some essential components and constraints that are summarized below from Roy Fielding's dissertation on the topic:
+
+> - **Client-server:** REST applications have a server that manages application data and state. The server communicates with a client that handles the user interactions. A clear separation of concerns divides the two components. This means you can update and improve them in independent tracks.
+> - **Stateless:** servers don’t maintain any client state. Clients manage their application state. Their requests to servers contain all the information required to process them.
+> - **Cacheable:** servers must mark their responses as cacheable or not. So, infrastructures and clients can cache them when possible to improve performance. They can dispose of non-cacheable Information, so no client uses stale data.
+> - **Uniform interface:** this constraint is REST’s most well-known feature or rule, depending on who you ask. Fielding says “The central feature that distinguishes the REST architectural style from other network-based styles is its emphasis on a uniform interface between components.” REST services provide data as resources, with a consistent namespace.
+> **Layered system** – components in the system cannot “see” beyond their layer. So, you can easily add load-balancers and proxies to improve security or performance.
+
+Despite its simplicity in definition, this RESTful architectural style that constrains the applications using it to use a _uniform interface_ where verbs (`GET`, `POST`, `PUT`, `PATCH` etc.) act on data resources in a clearly defined way, has been the basis for a large number of well-scaled and highly available APIs. Popular applications that have used this RESTful architectural style include Stripe, Twilio, Uber among many others.
+
+Evidently, the skill of both RESTful API programming and design has evolved to become an important part of any software engineer's skill-set, given the number of enterprises using decomposed REST APIs to provide access to their data resources both to clients as well as to other services and APIs within their organizations.
 
 ## Roles for Skill
 
@@ -140,13 +168,13 @@ A testing strategy recommended by [SISENSE](https://www.sisense.com/blog/rest-ap
 
 The skill of RESTful API programming and design is one that emerges by an amalgamation of other more "atomic" skills which are often cultivated both by academia and industry. While academia provides the initial foundations in schools and universities in core concepts essential to this skill, industry provides a platform to further hone this skill by actually producing software artifacts that are production-ready.
 
-### Role of Academia:
+### Role of Academia
 
 Introductory programming classes offered at schools and universities provide students the requisite foundation in using programming constructs and teach them how to convert logic to code. Courses offered at universities focussed on _Computer Networks, Web Programming, Database Management Systems, and Object-Oriented Design_ serve as a solid pre-requisite to the cultivation of this skill. Higher-level programs and graduate courses also teach the finer aspects of producing high-quality RESTful APIs by introducing notions of good software design, scalable systems, and software quality.
 
 Besides the instructional aspects of academia, it is important to not discount the facet of research that many individuals are actively involved in at universities and research institutions. Research on REST APIs, microservices, and the design of large scale distributed systems has proven to be integral to providing direction every time industry reaches a bottleneck. This skill, thus, at its highest point would involve contributing to research in the same or related field.
 
-### Role of Industry:
+### Role of Industry
 
 Industry plays a rather different role by allowing engineers across experience levels to work on REST APIs (since this happens to be the skill under consideration) in an often domain-specific setting. For instance, consider a company that sources location and map data to end-users, engineers working on such a system will be developing APIs specific to the domain of geospatial data. This conceives a new dimension to the skill by taking the _raw_ skill of programming RESTful APIs to a more wholesome skill of programming and designing RESTful APIs specific to a particular application context (which is the intersection of domain knowledge areas and technical knowledge areas).
 
@@ -186,7 +214,7 @@ Most importantly, industry provides a hands-on approach to the cultivation of th
 
 ## Skill Self-Assessment (My Skill Score (1 – 10) and Reasons for Self-Assigned Score)
 
-### 8/10
+**8/10**
 
 **Reasons for this self-assigned score:**
 I have worked in the capacity of a software engineer with most of my tasks centred around the development of RESTful APIs for about one and a half years. In this time, I've worked through the previously mentioned activities and have been actively involved in the production of the aforementioned artifacts. Given that I've worked through a transition process to break a monolith into microservices to enhance maintainability and separation of concerns as prescribed by the concepts of Service-Oriented Architecture, I've also observed the benefits that come with the use of lighter RESTful APIs instead of highly coupled monoliths.
