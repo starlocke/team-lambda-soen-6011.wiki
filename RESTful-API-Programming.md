@@ -16,7 +16,7 @@ The exponential growth of data that has come with the onset of _The Information 
 
 * A grasp on the fundamental concepts of application layer network protocols, specifically HTTP
 
-* Proficiency with the core language features and constructs of any imperative [2] programming language
+* Proficiency with the core language features and constructs of any imperative[2] programming language
 
 ## Related Software Engineering Area(s)
 
