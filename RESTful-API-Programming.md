@@ -47,10 +47,10 @@ While user-agents and web browser technology developments have been largely resp
 REST defines some essential components and constraints that are summarized below from Roy Fielding's dissertation on the topic[5][6][7]:
 
 > - **Client-server:** REST applications have a server that manages application data and state. The server communicates with a client that handles the user interactions. A clear separation of concerns divides the two components. This means you can update and improve them in independent tracks.
-> - **Stateless:** servers don’t maintain any client state. Clients manage their application state. Their requests to servers contain all the information required to process them.
-> - **Cacheable:** servers must mark their responses as cacheable or not. So, infrastructures and clients can cache them when possible to improve performance. They can dispose of non-cacheable Information, so no client uses stale data.
-> - **Uniform interface:** this constraint is REST’s most well-known feature or rule, depending on who you ask. Fielding says “The central feature that distinguishes the REST architectural style from other network-based styles is its emphasis on a uniform interface between components.” REST services provide data as resources, with a consistent namespace.
-> - **Layered system** – components in the system cannot “see” beyond their layer. So, you can easily add load-balancers and proxies to improve security or performance.
+> - **Stateless:** Servers don’t maintain any client state. Clients manage their application state. Their requests to servers contain all the information required to process them.
+> - **Cacheable:** Servers must mark their responses as cacheable or not. So, infrastructure and clients can cache them when possible to improve performance. They can dispose of non-cacheable information so that no client uses stale data.
+> - **Uniform interface:** This constraint is REST’s most well-known feature or rule, depending on who you ask. Roy Fielding says “The central feature that distinguishes the REST architectural style from other network-based styles is its emphasis on a uniform interface between components.” REST services provide data as resources, with a consistent namespace.
+> - **Layered system** – Components in the system cannot “see” beyond their layer. So, you can easily add load-balancers and proxies to improve security or performance.
 
 Despite its simplicity in definition, this RESTful architectural style that constrains the applications using it to use a _uniform interface_ where verbs (`GET`, `POST`, `PUT`, `PATCH` etc.) act on data resources in a clearly defined way, has been the basis for a large number of well-scaled and highly available APIs. Popular applications that have used this RESTful architectural style include Stripe, Twilio, Uber among many others.
 
