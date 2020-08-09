@@ -1,6 +1,6 @@
 # RESTful API Programming
 
-The exponential growth of data that has come with the onset of _The Information Age_ has created an ever-widening problem space that converges to a few key questions out of which the one of interest to this article is - how can this data be accessed over an inter-network like the Internet? RESTful APIs have emerged from the corresponding solution space as a popular and scalable answer. The skill of programming and designing RESTful APIs therewith has become an integral skill for a software engineer.
+The exponential growth of data that has come with the onset of _The Information Age_[1] has created an ever-widening problem space that converges to a few key questions out of which the one of interest to this article is - how can this data be accessed over an inter-network like the Internet? RESTful APIs have emerged from the corresponding solution space as a popular and scalable answer. The skill of programming and designing RESTful APIs therewith has become an integral skill for a software engineer.
 
 ## Classification of Skill
 
@@ -16,7 +16,7 @@ The exponential growth of data that has come with the onset of _The Information 
 
 * A grasp on the fundamental concepts of application layer network protocols, specifically HTTP
 
-* Proficiency with the core language features and constructs of any imperative programming language
+* Proficiency with the core language features and constructs of any imperative [2] programming language
 
 ## Related Software Engineering Area(s)
 
@@ -24,7 +24,7 @@ The exponential growth of data that has come with the onset of _The Information 
  - Software Testing
  - Software Design
  - Software Construction
- - Agile Software Project Management
+ - Agile Software Project Management[3]
 
 ## Rationale for Skill
 
@@ -36,15 +36,15 @@ For long and till today, most web applications have been developed as monoliths 
 
 ### Decomposition - A Key Driver of Scalable Web Application Architecture
 
-Consequently, engineering teams began decomposing web applications to usher in an era of more decentralized and clearly separated services. This allowed for both decentralized development and release processes. While the initial days of this transition employed SOAP (Simple Object Access Protocol) with XML (eXtensible Markup Language) as the data interchange standard, it was replaced soon with REST (Representational State Transfer) which was commonly utilized with lighter JSON (JavaScript Object Notation) payloads. It is important to mention that REST does not insist on the use of JSON. Instead, it allows for any universally accepted data interchange standard.
+Consequently, engineering teams began decomposing web applications to usher in an era of more decentralized and clearly separated services. This allowed for both decentralized development and release processes. While the initial days of this transition employed SOAP (Simple Object Access Protocol) with XML (eXtensible Markup Language) as the data interchange standard [4], it was replaced soon with REST (Representational State Transfer) which was commonly utilized with lighter JSON (JavaScript Object Notation) payloads. It is important to mention that REST does not insist on the use of JSON. Instead, it allows for any universally accepted data interchange standard.
 
 ### REST APIs versus Web Services
 
-While user-agents and web browser technology developments have been largely responsible for the popularity of REST APIs, a REST API is ultimately an API (Application Programming Interface) and not a web service because APIs by definition are a set of protocols that govern the communication between applications, in general; a web service is an application that very specifically communicates over the world-wide-web (which uses HTTP) with another application to exchange data resources. The difference between the two terms is elucidated when the fact that REST is protocol-agnostic becomes clear from its specification in Chapter 5 of Roy Fielding's dissertation.
+While user-agents and web browser technology developments have been largely responsible for the popularity of REST APIs, a REST API is ultimately an API (Application Programming Interface) and not a web service because APIs by definition are a set of protocols that govern the communication between applications, in general; a web service is an application that very specifically communicates over the world-wide-web (which uses HTTP) with another application to exchange data resources. The difference between the two terms is elucidated when the fact that REST is protocol-agnostic becomes clear from its specification in Chapter 5 of Roy Fielding's dissertation [5].
 
 ### REST in a nutshell
 
-REST defines some essential components and constraints that are summarized below from Roy Fielding's dissertation on the topic:
+REST defines some essential components and constraints that are summarized below from Roy Fielding's dissertation on the topic [5][6][7]:
 
 > - **Client-server:** REST applications have a server that manages application data and state. The server communicates with a client that handles the user interactions. A clear separation of concerns divides the two components. This means you can update and improve them in independent tracks.
 > - **Stateless:** servers don’t maintain any client state. Clients manage their application state. Their requests to servers contain all the information required to process them.
@@ -76,13 +76,13 @@ RESTful API design and programming have several activities spanning a few minute
   - Software Architect
 
 **Artifacts produced:** 
-  - Most importantly, an API contract
+  - Most importantly, an API contract[8]
   - User Stories that enumerate the endpoints and their respective functionality as well as request/response schema
   - A Swagger/OpenAPI document with request/response schema definitions and endpoints albeit without API interactivity
 
 In most organizations that have resources represented as data, stored in databases of any type (relational, object-relational, document, etc.), there comes a point in time when clients and end-users might want to consume an interface that allows access to this data. If the exposed API is chosen to comply with the REST architectural style, then the design is critical as this activity lays the foundations for activities that follow.
 
-There have been conventions that have been prescriptive to RESTful API design, some of which are listed below:
+There have been conventions that have been prescriptive to RESTful API design, some of which are listed below[9]:
  
  - Use nouns in URIs to denote resources
  - Prefer using plural forms of these _resource_ nouns
@@ -94,7 +94,7 @@ There have been conventions that have been prescriptive to RESTful API design, s
  - Utilize query parameters instead of entirely new endpoints to perform searching, sorting and filtering
  - In concordance with the underlying stateless HTTP protocol, RESTful APIs should be stateless ie. independent of previous requests
  - For authorization and authentication, it is scalable to use tokens like JSON Web Tokens alongside OAuth
- - Use HTTP status codes conforming to [RFC 2616](https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html)
+ - Use HTTP status codes conforming to RFC 2616[10]
  - Document the API using the OpenAPI standard
 
 ### Developing the Endpoints
@@ -114,7 +114,7 @@ Some popular frameworks that facilitate REST API development -
  - JAX-RS (uses Java)
  - Liberator (uses Clojure, a functional programming language)
 
-After making this intermediate technology choice, the engineers can proceed with creating these endpoints. It is assumed by this article and will not be elaborated that the database design and implementation are robust and scalable. Using one database type over another is rarely a problem unless the application domain is inherently suited to specific engines because there is normally a mapping tool or library that handles the mapping between intrinsically incompatible types. _AllegroGraph_, a graph database, is a good fit for geospatial data.
+After making this intermediate technology choice, the engineers can proceed with creating these endpoints. It is assumed by this article and will not be elaborated that the database design and implementation are robust and scalable. Using one database type over another is rarely a problem unless the application domain is inherently suited to specific engines because there is normally a mapping tool or library that handles the mapping between intrinsically incompatible types. _AllegroGraph_[11], a graph database, is a good fit for geospatial data.
 While most of these frameworks come with Object-Relational (or) Object-Document Mapping baked-in, it is possible that the occasional custom, 100-line long query might be required which would need to be passed directly to the database management system to process. In such cases, only the mapping from the relational record (or) document back to object or structural entity would be required from the mapping library.
 
 In order for an authentication and authorization standard to be utilized by the API (as suggested by the design activity), libraries that abstract the detail of creating JSON Web Tokens and interacting with intra-organization or external identity servers prove to be a good option. This way, engineers working on the API only need to call a method validating the token supplied by the user before proceeding to take action on a request. It is also an implicit requirement that when there an authentication and authorization standard followed, that there must be an endpoint on the API to retrieve a token when provided acceptable credentials.
@@ -129,9 +129,9 @@ In order for an authentication and authorization standard to be utilized by the 
 
 Although often categorized as a whole skill discipline in itself, testing forms an important part of RESTful API development. Not only does it validate that the API works as expected but also ensures that it fulfills the specification described in the API contract and end-user workflows. It is common for applications without visual user interfaces to not have feature and integration tests but it is prescribed because an end-user using the API, in order to perform an action may be required to go sequentially through a series of requests to multiple endpoints before acquiring the expected composite response.
 
-A testing strategy recommended by [SISENSE](https://www.sisense.com/blog/rest-api-testing-strategy-what-exactly-should-you-test/):
+A testing strategy recommended by SISENSE[12]:
 
- - Verify correct HTTP status code. 
+ - Verify correct HTTP status code[10]. 
 
    For example, creating a resource should return `201 CREATED` and unauthorized requests should return `403 FORBIDDEN`, etc.
 
@@ -158,7 +158,7 @@ A testing strategy recommended by [SISENSE](https://www.sisense.com/blog/rest-ap
  **Artifacts produced:** 
   - Comprehensive documentation compliant with the OpenAPI standard which is easily available and accessible to end-users
 
- This activity is intertwined with the development process and is best done as and when the endpoints are being developed. The documentation enumerates the endpoints of the API, describing requests, responses, status codes of return responses, error messages (and what they mean). In addition to these, when using OpenAPI, a Swagger UI is provided that allows users to interact with the API by filling out form fields for request properties.
+ This activity is intertwined with the development process and is best done as and when the endpoints are being developed. The documentation enumerates the endpoints of the API, describing requests, responses, status codes of return responses, error messages (and what they mean)[13]. In addition to these, when using OpenAPI, a Swagger UI is provided that allows users to interact with the API by filling out form fields for request properties.
 
 ## Real-World Example/Scenario of Skill (Text, Graphic, Audio, Video)
 
@@ -217,7 +217,7 @@ Most importantly, industry provides a hands-on approach to the cultivation of th
 **8/10**
 
 **Reasons for this self-assigned score:**
-I have worked in the capacity of a software engineer with most of my tasks centred around the development of RESTful APIs for about one and a half years. In this time, I've worked through the previously mentioned activities and have been actively involved in the production of the aforementioned artifacts. Given that I've worked through a transition process to break a monolith into microservices to enhance maintainability and separation of concerns as prescribed by the concepts of Service-Oriented Architecture, I've also observed the benefits that come with the use of lighter RESTful APIs instead of highly coupled monoliths.
+I have worked in the capacity of a software engineer with most of my tasks centred around the development of RESTful APIs for about one and a half years. In this time, I've worked through the previously mentioned activities and have been actively involved in the production of the aforementioned artifacts. Given that I've worked through a transition process to break a monolith into microservices[14] to enhance maintainability and separation of concerns as prescribed by the concepts of Service-Oriented Architecture, I've also observed the benefits that come with the use of lighter RESTful APIs instead of highly coupled monoliths.
 
 Nevertheless, it is a long way before I can deem myself an expert and in the context of today's ever so rapidly evolving software engineering world where problems are solved nearly as fast as they are created, it has become imperative that I, as a software engineer, adapt to these evolutions.
 
@@ -225,30 +225,30 @@ Nevertheless, it is a long way before I can deem myself an expert and in the con
 
 1. Hilbert, M. and Lopez, P., 2011. The World's Technological Capacity to Store, Communicate, and Compute Information. Science, 332(6025), pp.60-65.
 
-2. Dingsøyr, T., Nerur, S., Balijepally, V. and Moe, N., 2012. A decade of agile methodologies: Towards explaining agile software development. Journal of Systems and Software, 85(6), pp.1213-1221.
+2. Cs.lmu.edu. 2020. Paradigms. [online] Available at: <https://cs.lmu.edu/~ray/notes/paradigms/> [Accessed 9 August 2020].
 
-3. Cs.lmu.edu. 2020. Paradigms. [online] Available at: <https://cs.lmu.edu/~ray/notes/paradigms/> [Accessed 9 August 2020].
+3. Dingsøyr, T., Nerur, S., Balijepally, V. and Moe, N., 2012. A decade of agile methodologies: Towards explaining agile software development. Journal of Systems and Software, 85(6), pp.1213-1221.
 
-4. martinfowler.com. 2020. Richardson Maturity Model. [online] Available at: <https://martinfowler.com/articles/richardsonMaturityModel.html> [Accessed 9 August 2020].
+4. The ReadMe Blog. 2020. The History Of REST Apis. [online] Available at: <https://blog.readme.com/the-history-of-rest-apis/> [Accessed 9 August 2020].
 
-5. The ReadMe Blog. 2020. The History Of REST Apis. [online] Available at: <https://blog.readme.com/the-history-of-rest-apis/> [Accessed 9 August 2020].
+5. Fielding, R., 2020. Fielding Dissertation: CHAPTER 5: Representational State Transfer (REST). [online] Ics.uci.edu. Available at: <https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm> [Accessed 9 August 2020].
 
-6. Documenting APIs. 2020. Documenting Apis: A Guide For Technical Writers And Engineers. [online] Available at: <https://idratherbewriting.com/learnapidoc/> [Accessed 9 August 2020].
+6. martinfowler.com. 2020. Richardson Maturity Model. [online] Available at: <https://martinfowler.com/articles/richardsonMaturityModel.html> [Accessed 9 August 2020].
 
 7. Karl, Z., vahab, r., Hegde, H., Gentile, V., Wilson, S., Johnson, E., Ali, A., Godse, P., Kobbanna, S., Kumar, P., Brihan, S. and Patil, S., 2020. REST Architectural Constraints - REST API Tutorial. [online] Restfulapi.net. Available at: <https://restfulapi.net/rest-architectural-constraints/> [Accessed 9 August 2020].
 
-8. Fielding, R., 2020. Fielding Dissertation: CHAPTER 5: Representational State Transfer (REST). [online] Ics.uci.edu. Available at: <https://www.ics.uci.edu/~fielding/pubs/dissertation/rest_arch_style.htm> [Accessed 9 August 2020].
+8. Lane, K., 2020. API Evangelist | What Is An API Contract?. [online] API Evangelist. Available at: <https://apievangelist.com/2019/07/15/what-is-an-api-contract/> [Accessed 9 August 2020].
 
-9. Sisense. 2020. REST API Testing Strategy: What Exactly Should You Test? L Sisense. [online] Available at: <https://www.sisense.com/blog/rest-api-testing-strategy-what-exactly-should-you-test/> [Accessed 9 August 2020].
+9. Medium. 2020. REST: Good Practices For API Design. [online] Available at: <https://medium.com/hashmapinc/rest-good-practices-for-api-design-881439796dc9> [Accessed 9 August 2020].
 
 10. W3.org. 2020. HTTP/1.1: Status Code Definitions. [online] Available at: <https://www.w3.org/Protocols/rfc2616/rfc2616-sec10.html> [Accessed 9 August 2020].
 
-11. Wittern, E., Ying, A., Zheng, Y., Laredo, J., Dolby, J., Young, C. and Slominski, A., 2020. Opportunities In Software Engineering Research For Web API Consumption. [online] Arxiv.org. Available at: <https://arxiv.org/pdf/1705.06586.pdf> [Accessed 9 August 2020].
+11. En.wikipedia.org. 2020. Allegrograph. [online] Available at: <https://en.wikipedia.org/wiki/AllegroGraph> [Accessed 9 August 2020].
 
-12. Escobar, D., Cardenas, D., Amarillo, R., Castro, E., Garces, K., Parra, C. and Casallas, R., 2016. Towards the understanding and evolution of monolithic applications as microservices. 2016 XLII Latin American Computing Conference (CLEI),.
+12. Sisense. 2020. REST API Testing Strategy: What Exactly Should You Test? L Sisense. [online] Available at: <https://www.sisense.com/blog/rest-api-testing-strategy-what-exactly-should-you-test/> [Accessed 9 August 2020].
 
-13. Lane, K., 2020. API Evangelist | What Is An API Contract?. [online] API Evangelist. Available at: <https://apievangelist.com/2019/07/15/what-is-an-api-contract/> [Accessed 9 August 2020].
+13. Documenting APIs. 2020. Documenting Apis: A Guide For Technical Writers And Engineers. [online] Available at: <https://idratherbewriting.com/learnapidoc/> [Accessed 9 August 2020].
 
-14. Medium. 2020. REST: Good Practices For API Design. [online] Available at: <https://medium.com/hashmapinc/rest-good-practices-for-api-design-881439796dc9> [Accessed 9 August 2020].
+14. Escobar, D., Cardenas, D., Amarillo, R., Castro, E., Garces, K., Parra, C. and Casallas, R., 2016. Towards the understanding and evolution of monolithic applications as microservices. 2016 XLII Latin American Computing Conference (CLEI),.
 
 15. En.wikipedia.org. 2020. Dreyfus Model Of Skill Acquisition. [online] Available at: <https://en.wikipedia.org/wiki/Dreyfus_model_of_skill_acquisition> [Accessed 9 August 2020].
