@@ -44,7 +44,7 @@ While user-agents and web browser technology developments have been largely resp
 
 ### REST in a nutshell
 
-REST defines some essential components and constraints that are summarized below from Roy Fielding's dissertation on the topic [5][6][7]:
+REST defines some essential components and constraints that are summarized below from Roy Fielding's dissertation on the topic[5][6][7]:
 
 > - **Client-server:** REST applications have a server that manages application data and state. The server communicates with a client that handles the user interactions. A clear separation of concerns divides the two components. This means you can update and improve them in independent tracks.
 > - **Stateless:** servers don’t maintain any client state. Clients manage their application state. Their requests to servers contain all the information required to process them.
