@@ -47,6 +47,16 @@
 | Surface duo          	| pass       	|
 
 
-## regression tests
+## snapshot testing
+
+* snapshot taken on commit c69b679cd26eedf725344f4b269d2578e363de4e
+* lastest test on commit c69b679cd26eedf725344f4b269d2578e363de4e
+
+| page/component 	| result 	|
+|----------------	|--------	|
+| index page     	| pass   	|
+| category page  	| pass   	|
+| author page    	| pass   	|
+| 404 page       	| pass   	|
 
 ## lint
