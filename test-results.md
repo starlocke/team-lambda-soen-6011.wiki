@@ -2,10 +2,10 @@
 
 | description                                                                                           	| result 	|
 |-------------------------------------------------------------------------------------------------------	|--------	|
-| after adding or removing a .md file will not break the site                                           	|        	|
-| after adding or removing a .md file, the index page will update accordingly                           	|        	|
-| after adding or removing a .md file, the category page will update accordingly                        	|        	|
-| after adding or removing a .md file, the author page will update accordingly                          	|        	|
+| after adding or removing a .md file will not break the site                                           	| pass       	|
+| after adding or removing a .md file, the index page will update accordingly                           	| pass       	|
+| after adding or removing a .md file, the category page will update accordingly                        	| pass       	|
+| after adding or removing a .md file, the author page will update accordingly                          	| pass       	|
 | after removing a .md file, its url will navigate to 404 page                                          	|        	|
 | the website will appear in google search with keyword "sestopia"                                      	| pass   	|
 | after adding or removing a tag in a .md file, the index and the category page will update accordingly 	|        	|
