@@ -1,3 +1,5 @@
+## dynamic pages
+
 | description                                                              	| result 	|
 |--------------------------------------------------------------------------	|--------	|
 | adding or removing a .md file will not break the site                    	|        	|
@@ -14,3 +16,8 @@
 |                                                                          	|        	|
 |                                                                          	|        	|
 |                                                                          	|        	|
+
+## search engine
+| description                                                              	| result 	|
+|--------------------------------------------------------------------------	|--------	|
+| search engine is case-insensative                                        	|        	|
