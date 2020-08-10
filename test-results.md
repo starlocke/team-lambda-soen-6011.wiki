@@ -1,23 +1,20 @@
 ## dynamic pages
 
-| description                                                              	| result 	|
-|--------------------------------------------------------------------------	|--------	|
-| adding or removing a .md file will not break the site                    	|        	|
-| adding or removing a .md file, the index page will update accordingly    	|        	|
-| adding or removing a .md file, the category page will update accordingly 	|        	|
-| adding or removing a .md file, the author page will update accordingly   	|        	|
-| after removing a .md file, its url will navigate to a 404 page           	|        	|
-| the website will appear in google search with keyword "sestopia"         	| pass   	|
-|                                                                          	|        	|
-|                                                                          	|        	|
-|                                                                          	|        	|
-|                                                                          	|        	|
-|                                                                          	|        	|
-|                                                                          	|        	|
-|                                                                          	|        	|
-|                                                                          	|        	|
+| description                                                                                           	| result 	|
+|-------------------------------------------------------------------------------------------------------	|--------	|
+| after adding or removing a .md file will not break the site                                           	|        	|
+| after adding or removing a .md file, the index page will update accordingly                           	|        	|
+| after adding or removing a .md file, the category page will update accordingly                        	|        	|
+| after adding or removing a .md file, the author page will update accordingly                          	|        	|
+| after removing a .md file, its url will navigate to 404 page                                          	|        	|
+| the website will appear in google search with keyword "sestopia"                                      	| pass   	|
+| after adding or removing a tag in a .md file, the index and the category page will update accordingly 	|        	|
+| after removing a category, its url will navigate to 404 page                                          	|        	|
+| after removing an author, its url will navigate to 404 page                                           	|        	|
+| after adding, removing or editing a header in .md, table of contents will update accordingly          	|        	|
 
 ## search engine
+
 | description                                                              	| result 	|
 |--------------------------------------------------------------------------	|--------	|
 | search engine is case insensitive                                        	|        	|
