@@ -20,4 +20,4 @@
 ## search engine
 | description                                                              	| result 	|
 |--------------------------------------------------------------------------	|--------	|
-| search engine is case-insensative                                        	|        	|
+| search engine is case insensitive                                        	|        	|
