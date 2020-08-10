@@ -23,7 +23,7 @@
 | users can search articles by classification of skill                        	| pass       	|
 | users can search articles by its partial content                             	| pass       	|
 | search results should update every time user changes input                  	| pass       	|
-| users are notified "no results found" with search engine return empty results | pass       	|
+| users are notified "no results found" when search engine returns empty results | pass       	|
 | whitespaces are allowed as separator of different keywords                    | pass       	|
 ## cross-browser and cross-device
 
