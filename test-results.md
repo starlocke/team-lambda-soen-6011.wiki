@@ -21,7 +21,7 @@
 | users can search articles by author's name                                	| pass       	|
 | users can search articles by title                                       	| pass       	|
 | users can search articles by classification of skill                        	| pass       	|
-
+| users can search articles by its partial content                             	| pass       	|
 ## cross-browser and cross-device
 
 | browser/device    	| result 	|
