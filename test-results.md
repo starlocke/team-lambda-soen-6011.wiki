@@ -17,7 +17,10 @@
 
 | description                                                              	| result 	|
 |--------------------------------------------------------------------------	|--------	|
-| search engine is case insensitive                                        	|        	|
+| search engine is case insensitive                                        	| pass       	|
+| users can search articles by author's name                                	| pass       	|
+| users can search articles by title                                       	| pass       	|
+| users can search articles by classification of skill                        	| pass       	|
 
 ## cross-browser and cross-device
 
