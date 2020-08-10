@@ -21,6 +21,23 @@
 
 ## cross-browser and cross-device
 
+| browser/device    	| result 	|
+|-------------------	|--------	|
+| chrome            	| pass   	|
+| safari            	| pass   	|
+| Firefox           	|        	|
+| IE                  	|        	|
+| Edge                 	|        	|
+| iPhone 5/SE       	|        	|
+| iPhone 6/7/8      	|        	|
+| iPhone 6/7/8 plus 	|        	|
+| iPhone X          	|        	|
+| iPad              	|        	|
+| iPad pro          	|        	|
+| Pixel 2           	|        	|
+| galax S5          	|        	|
+
+
 ## regression tests
 
 ## lint
