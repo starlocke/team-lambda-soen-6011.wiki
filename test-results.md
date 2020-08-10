@@ -1,1 +1,16 @@
-blank
+| description                                                              	| result 	|
+|--------------------------------------------------------------------------	|--------	|
+| adding or removing a .md file will not break the site                    	|        	|
+| adding or removing a .md file, the index page will update accordingly    	|        	|
+| adding or removing a .md file, the category page will update accordingly 	|        	|
+| adding or removing a .md file, the author page will update accordingly   	|        	|
+| after removing a .md file, its url will navigate to a 404 page           	|        	|
+|                                                                          	|        	|
+|                                                                          	|        	|
+|                                                                          	|        	|
+|                                                                          	|        	|
+|                                                                          	|        	|
+|                                                                          	|        	|
+|                                                                          	|        	|
+|                                                                          	|        	|
+|                                                                          	|        	|
