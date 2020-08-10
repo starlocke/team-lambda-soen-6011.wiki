@@ -22,6 +22,9 @@
 | users can search articles by title                                       	| pass       	|
 | users can search articles by classification of skill                        	| pass       	|
 | users can search articles by its partial content                             	| pass       	|
+| search results should update every time user changes input                  	| pass       	|
+| users are notified "no results found" with search engine return empty results | pass       	|
+| whitespaces are allowed as separator of different keywords                    | pass       	|
 ## cross-browser and cross-device
 
 | browser/device    	| result 	|
@@ -31,14 +34,17 @@
 | Firefox           	|        	|
 | IE                  	|        	|
 | Edge                 	|        	|
-| iPhone 5/SE       	|        	|
-| iPhone 6/7/8      	|        	|
-| iPhone 6/7/8 plus 	|        	|
-| iPhone X          	|        	|
-| iPad              	|        	|
-| iPad pro          	|        	|
-| Pixel 2           	|        	|
-| galax S5          	|        	|
+| iPhone 5/SE       	| pass       	|
+| iPhone 6/7/8      	| pass       	|
+| iPhone 6/7/8 plus 	| pass       	|
+| iPhone X          	| pass       	|
+| iPad              	| pass       	|
+| iPad pro          	| pass       	|
+| Pixel 2           	| pass       	|
+| Pixel 2 XL          	| pass       	|
+| Galaxy S5          	| pass       	|
+| Galaxy fold          	| pass       	|
+| Surface duo          	| pass       	|
 
 
 ## regression tests
