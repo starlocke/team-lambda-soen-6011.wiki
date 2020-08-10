@@ -5,7 +5,7 @@
 | adding or removing a .md file, the category page will update accordingly 	|        	|
 | adding or removing a .md file, the author page will update accordingly   	|        	|
 | after removing a .md file, its url will navigate to a 404 page           	|        	|
-| the website will appear in google search with keyword "sestopia"         	|        	|
+| the website will appear in google search with keyword "sestopia"         	| pass   	|
 |                                                                          	|        	|
 |                                                                          	|        	|
 |                                                                          	|        	|
