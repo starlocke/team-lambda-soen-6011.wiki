@@ -10,7 +10,7 @@ Skills
 Test Driven Development Testing
 Very good trend in the market. Many job requirements require TDD testing as a skill. It helps in projects by creating a small area to work upon. Thus, developers can focus easily on one feature at a time. Moreover, for any project, it is very critical to create clean and working code. Thus, I choose this skill to implement the project as well as to develop industrial experience. 
 		RESTful API Programming
-Developing RESTful applications came as a natural extension to routine work that Warren has been doing professionally over the past year. Besides, it has become evident to engineering teams all over the world that exposing the data resources which their applications use to third-party developers has proven useful to innovation that utilizes their organization’s platform. With an increasing number of users using applications that are served over the Internet, REST APIs have evolved to become a standard for systems that must scale. Most importantly, Warren has worked on applications that have consumed publicly accessible REST APIs 
+Developing RESTful APIs came as a natural extension to routine work that Warren has been doing professionally over the past year. Besides, it has become evident to engineering teams all over the world that exposing the data resources which their applications use to third-party developers has proven useful to innovation that utilizes their organization’s platform. With an increasing number of users using applications that are served over the Internet, REST APIs have evolved to become a standard for systems that must scale. Most importantly, Warren has worked on applications that have consumed popular publicly accessible REST APIs and this has been a motivating factor to work on the development of these REST APIs for organizations with a large number of data resources that seek to expose these resources publicly through an API.
 		Elicitation Techniques
 Requirement elicitation is one of the most important and critical phases in a software development lifecycle. The main motive of choosing this skill was to learn different ways of information gathering before developing any application which ensures reducing the risks of changing requirements in the middle. Another reason was, understanding the requirements in a more broader way before directly jumping to design and development since any information being misinterpreted would lead to incorrect design thus, affecting user experience. This skill is critical for any software development project when we have insufficient/ambiguous information to proceed the project with. Identifying clear requirements was achieved by using Questionnaire technique of requirement elicitation. 
 		Conducting a Scrum Meeting
@@ -41,8 +41,8 @@ Completely new theme. Most things used the first time except the coding part.
 Chirag:
 Xxx
 
-Person:
-Xxx
+Warren:
+		
 
 Here:
 Xxx
@@ -60,7 +60,7 @@ Styled Components- It lets us use actual CSS syntax inside our components. It is
 Markdown for our content- It is a plain text syntax used for writing text documents which can be transformed into HTML. Punctuation characters are used by markdown to indicate HTML elements and these punctuations get converted into HTML tags during a transformation or export process.
 FlexSearch- “It is a high performance REST based full-text searching platform built on top of the popular Lucene search library.” It is about extensibility and maintainability providing minimum overhead.
 Yarn- Yarn is a package manager specifically for NodeJS JavaScript runtime. It helps in maintaining dependencies to one another. 
-// Google Site Search for fallback when there is no JavaScript.
+Google Site Search for fallback when there is no JavaScript- Since the search powering the website was implemented entirely using JavaScript on the client-side. When JS is disabled, a fallback is needed. Consequently, it was decided that the search gets delegated to Google Site search when JS is disabled. This was not as simple to implement because it required that the site be properly indexed by Google.
 
 
 Development tools
@@ -98,3 +98,12 @@ Conclusion
 
 References 
 https://www.gatsbyjs.org/docs/glossary/yarn/
+https://flexsearch.net/docs/quick-start/overview/
+https://marketingplatform.google.com/about/tag-manager/
+https://thenewstack.io/static-site-revolution-top-websites-built-with-gatsby/
+https://en.wikipedia.org/wiki/Travis_CI
+https://validator.w3.org/
+http://jigsaw.w3.org/css-validator/
+https://en.wikipedia.org/wiki/Heroku
+https://en.wikipedia.org/wiki/ESLint
+https://prettier.io/docs/en/index.html
