@@ -2,7 +2,7 @@ The exponential growth of data that has come with the onset of _The Information 
 
 ## Classification of Skill
 
-Although, most people would classify this skill simply as a _technical_ or _hard_ skill, it is more multi-dimensional and thus each dimension is scored on a scale of 10 on a polar chart.
+Although most people would classify this skill simply as a _technical_ or _hard_ skill, it is more multi-dimensional and thus each dimension is scored on a scale of 10 on a polar chart.
 
  - Technical Skills: 10
  - Human Relation Skills: 4
@@ -166,13 +166,13 @@ A testing strategy recommended by SISENSE [[12]](https://www.sisense.com/blog/re
 
 ## Real-World Examples
 
-While actually developing and writing the code for a RESTful API maybe very time consuming and may require that the reader know a specific programming language, only a simple algorithm for a RESTful API application is given here. Besides this, two more examples are provided, later on.
+While actually developing and writing the code for a RESTful API may be very time consuming and may require that the reader know a specific programming language, only a simple algorithm for a RESTful API application is given here. Besides this, two more examples are provided, later on.
 
 ### A Generalized Algorithm for a RESTful API
 
 For the purpose of this algorithm written in pseudocode, the [Python Flask](https://flask.palletsprojects.com/en/1.1.x/) application structure has been used.
 
-The chosen data source for this example consists of Student records and the there are going to be 4 endpoints exposed:
+The chosen data source for this example consists of Student records and there are going to be 4 endpoints exposed:
 
 - `GET` endpoint to get a specific student by ID on  `/students/:id`
 
@@ -229,7 +229,7 @@ end
 
 ### A Hands-on Approach - Consuming a REST API
 
-This video introduces the viewer to some REST API concepts by making sample calls to Facebook's Graph API, Google Maps' API, Instagram's Media Search API, and Twitter's Status Update API. This provides a real world example of how REST APIs can be consumed by a third-party developer.
+This video introduces the viewer to some REST API concepts by making sample calls to Facebook's Graph API, Google Maps' API, Instagram's Media Search API, and Twitter's Status Update API. This provides a real-world example of how REST APIs can be consumed by a third-party developer.
 
 <iframe width="560" height="315" src="https://www.youtube.com/embed/7YcW25PHnAA" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
 
@@ -303,7 +303,7 @@ Most importantly, industry provides a hands-on approach to the cultivation of th
 
   In the process of development of RESTful APIs, the need for debugging becomes evident and necessary; debuggers and runtime developer consoles provide this required tooling.
    
-  Consider the example of Ruby and the Rails framework, [_pry_](https://github.com/pry/pry) or [_pry-byebug_](https://github.com/deivid-rodriguez/pry-byebug) are common choices.
+  Consider the example of Ruby and the Rails framework, [_pry_](https://github.com/pry/pry), or [_pry-byebug_](https://github.com/deivid-rodriguez/pry-byebug) are common choices.
 
   When using PHP, say with the [_Symfony_ framework](https://symfony.com), [_PsySH_](https://psysh.org) is often used.
 
@@ -318,7 +318,7 @@ For the purpose of this scoring in relation to the Dreyfus Model of Skill Acquis
 The factor of experience and years of practice and exposure to situations where the skill can be utilized is where I lack and thus, would not deem myself an expert.
 
 **Reasons for this self-assigned score:**
-I have worked in the capacity of a professional software engineer with most of my tasks centred around the development of RESTful APIs for about one and a half years. In this time, I've worked through the previously mentioned activities and have been actively involved in the production of the aforementioned artifacts. Given that I've worked through a transition process to break a monolith into microservices [[14]](https://ieeexplore.ieee.org/abstract/document/7833410) to enhance maintainability and separation of concerns as prescribed by the concepts of Service-Oriented Architecture, I've also observed the benefits that come with the use of lighter RESTful APIs instead of highly coupled monoliths.
+I have worked in the capacity of a professional software engineer with most of my tasks centered around the development of RESTful APIs for about one and a half years. In this time, I've worked through the previously mentioned activities and have been actively involved in the production of the aforementioned artifacts. Given that I've worked through a transition process to break a monolith into microservices [[14]](https://ieeexplore.ieee.org/abstract/document/7833410) to enhance maintainability and separation of concerns as prescribed by the concepts of Service-Oriented Architecture, I've also observed the benefits that come with the use of lighter RESTful APIs instead of highly coupled monoliths.
 
 ## References
 
