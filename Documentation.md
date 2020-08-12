@@ -47,8 +47,10 @@ Warren:
 Here:
 Xxx
 
-Last:
-Xxx
+Xiyun:
+  - Scrum methodology. the project is divided into small iterations(requirement -> implementation -> test -> merge -> deployment)
+  - Separation of concerns. The UI implementation is broken into different components with properly grained responsibility.
+
 
 
 
