@@ -1,5 +1,7 @@
 Welcome to the team-lambda-soen-6011 wiki!
 
+Team Lambda's version of SESTOPIA is hosted at https://sestopia-gatsby.herokuapp.com
+
 The project's closure report will have been submitted via the official file submission system.
 
 This wiki contains various working documents and artifacts.
