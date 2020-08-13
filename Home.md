@@ -4,3 +4,8 @@ The project's closure report will have been submitted via the official file subm
 
 This wiki contains various working documents and artifacts.
 
+## Skills
+
+[SESTOPIA-Skills-Selection](SESTOPIA-Skills-Selection)
+
+### Article Drafts
