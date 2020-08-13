@@ -35,3 +35,7 @@ The [Issues Section](https://github.com/starlocke/team-lambda-soen-6011/issues?q
 ## Test Results
 
 * [test-results](test-results) -- (Semi-?)manually(?) performed tests; results
+
+## Acknowledgements
+
+[Acknowledgements](Acknowledgements)
