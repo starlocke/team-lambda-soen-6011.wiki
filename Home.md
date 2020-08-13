@@ -7,5 +7,6 @@ This wiki contains various working documents and artifacts.
 ## Skills
 
 [SESTOPIA-Skills-Selection](SESTOPIA-Skills-Selection)
+(contains links to the drafts of the articles -- which are all outdated)
 
-### Article Drafts
+
