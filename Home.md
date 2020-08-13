@@ -9,7 +9,7 @@ This wiki contains various working documents and artifacts.
 ## Skills
 
 [SESTOPIA-Skills-Selection](SESTOPIA-Skills-Selection)
-(contains links to the drafts of the articles -- which are all outdated)
+(contains links to the drafts of the articles -- which are all outdated -- the real content is in the project source code now)
 
 [TEMPLATE-FOR-YOUR-ARTICLE](TEMPLATE-FOR-YOUR-ARTICLE) -- a template used to kickstart the article writing process
 
