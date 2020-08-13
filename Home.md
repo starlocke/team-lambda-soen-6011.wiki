@@ -9,4 +9,9 @@ This wiki contains various working documents and artifacts.
 [SESTOPIA-Skills-Selection](SESTOPIA-Skills-Selection)
 (contains links to the drafts of the articles -- which are all outdated)
 
+## Meeting Notes
 
+[Meeting-Minutes-2020.07.04](Meeting-Minutes-2020.07.04)
+[]()
+[]()
+[]()
