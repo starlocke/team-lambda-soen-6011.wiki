@@ -15,19 +15,19 @@ This wiki contains various working documents and artifacts.
 
 ## Meeting Notes
 
-[Meeting-Minutes-2020.07.04](Meeting-Minutes-2020.07.04)
-[Meeting-Minutes-2020.07.10](Meeting-Minutes-2020.07.10)
-[Meeting-Minutes-2020.07.12](Meeting-Minutes-2020.07.12)
-[Meeting-Minutes-2020.07.18](Meeting-Minutes-2020.07.18)
-[Meeting-Minutes-2020.07.27-D1-Visibility-Marker](Meeting-Minutes-2020.07.27-D1-Visibility-Marker)
-[Meeting-Minutes-2020.08.08](Meeting-Minutes-2020.08.08)
+* [Meeting-Minutes-2020.07.04](Meeting-Minutes-2020.07.04)
+* [Meeting-Minutes-2020.07.10](Meeting-Minutes-2020.07.10)
+* [Meeting-Minutes-2020.07.12](Meeting-Minutes-2020.07.12)
+* [Meeting-Minutes-2020.07.18](Meeting-Minutes-2020.07.18)
+* [Meeting-Minutes-2020.07.27-D1-Visibility-Marker](Meeting-Minutes-2020.07.27-D1-Visibility-Marker)
+* [Meeting-Minutes-2020.08.08](Meeting-Minutes-2020.08.08)
 
 ## Dev Notes
 
-[Dev-Notes---Accessibility](Dev-Notes---Accessibility)
-[Dev-Notes---CRC-Sample](Dev-Notes---CRC-Sample)
-[Dev-Notes---Markdown](Dev-Notes---Markdown)
+* [Dev-Notes---Accessibility](Dev-Notes---Accessibility)
+* [Dev-Notes---CRC-Sample](Dev-Notes---CRC-Sample)
+* [Dev-Notes---Markdown](Dev-Notes---Markdown)
 
 ## Test Results
 
-[test-results](test-results) -- (Semi-?)manually(?) performed tests; results
+* [test-results](test-results) -- (Semi-?)manually(?) performed tests; results
