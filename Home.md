@@ -6,6 +6,10 @@ The project's closure report will have been submitted via the official file subm
 
 This wiki contains various working documents and artifacts.
 
+## Project Management
+
+The [Issues Section](https://github.com/starlocke/team-lambda-soen-6011/issues?q=is%3Aissue) contains a large portion of task/issue management throughout the life of this project.
+
 ## Skills
 
 [SESTOPIA-Skills-Selection](SESTOPIA-Skills-Selection)
