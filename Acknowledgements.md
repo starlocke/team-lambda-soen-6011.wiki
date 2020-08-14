@@ -13,15 +13,25 @@
 ## Development Technology Stack
 
 * [Gatsby](https://www.gatsbyjs.com/) -- static website engine/framework
-   - and various extensions
+   - [FlexSearch](https://flexsearch.net/) -- search engine
 * [imagecharts](https://www.image-charts.com/) -- embedded charts
 * [CRC Card Maker](https://echeung.me/crcmaker/) -- CRC creator
 * [Yarn](https://yarnpkg.com/) -- package manager
+* [Prettier](https://prettier.io/docs/en/index.html) -- code beautifier, for consistency
+* [Jest](https://jestjs.io/) -- "a delightful JavaScript Testing Framework with a focus on simplicity" (quoting their marketing text)
 
 ## Web
 
+* [Google](https://www.google.com/) -- fallback search engine
 * [Google Analytics](https://analytics.google.com)
 * [Google Search Console](https://search.google.com/search-console/about)
+* [Google Tag Manager](https://marketingplatform.google.com/about/tag-manager/)
+* [Google Adsense](https://www.google.com/adsense/start/) -- monetization (they don't approve of SESTOPIA yet, unfortunately)
+
+## Test Tools
+
+* [W3C Markup Validation Service](https://validator.w3.org/)
+* [W3C CSS Validation Service](http://jigsaw.w3.org/css-validator/)
 
 ## Leftovers
 
