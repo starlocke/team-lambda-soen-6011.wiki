@@ -36,3 +36,4 @@
 ## Leftovers
 
 * [Grav](https://getgrav.org/) -- candidate website engine/framework
+* [PlantUML](https://plantuml.com/) -- documentation support
