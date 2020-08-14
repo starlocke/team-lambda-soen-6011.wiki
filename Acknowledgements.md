@@ -9,6 +9,7 @@
 * [WhatsApp](https://www.whatsapp.com/) - Team Communication
 * [Discord](https://discord.com/) - Team Communication (better)
 * [Zoom](https://zoom.us/) - Team Communication
+- [Pollmaster](https://top.gg/bot/444514223075360800) -- voting within Discord
 
 ## Development Technology Stack
 
