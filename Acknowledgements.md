@@ -36,12 +36,12 @@
 
 ## Project Managaement
 
-- [Gitflow](https://nvie.com/posts/a-successful-git-branching-model/) -- a successful branching model
+* [Gitflow](https://nvie.com/posts/a-successful-git-branching-model/) -- a successful branching model
+* Sommerville, Kerry (2007). Hospitality Employee Management and Supervision: Concepts and Practical Applications. Hoboken, NJ: John Wiley & Sons, Inc. p. 328. ISBN 9780471745228. -- the 3 skill categories "technical, human, and conceptual"
 
 ## Academia
 
 * Concordia University. Summer 2020. SOEN 6011 "Software Processes" Course, by Professor P. Kamthan.
-* Sommerville, Kerry (2007). Hospitality Employee Management and Supervision: Concepts and Practical Applications. Hoboken, NJ: John Wiley & Sons, Inc. p. 328. ISBN 9780471745228. -- the 3 skill categories "technical, human, and conceptual"
 
 ## Leftovers
 
