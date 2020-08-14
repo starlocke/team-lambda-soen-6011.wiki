@@ -38,4 +38,4 @@ This wiki contains various working documents and artifacts.
 
 ## Acknowledgements
 
-[Acknowledgements](Acknowledgements)
+* [Acknowledgements](Acknowledgements)
