@@ -35,7 +35,7 @@
 
 ## Project Managaement
 
-* Gitflow -- a successful branching model
+- [Gitflow](https://nvie.com/posts/a-successful-git-branching-model/) -- a successful branching model
 
 ## Academia
 
