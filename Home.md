@@ -8,18 +8,14 @@ This wiki contains various working documents and artifacts.
 
 ## Project Management
 
-The [Issues Section](https://github.com/starlocke/team-lambda-soen-6011/issues?q=is%3Aissue) contains a large portion of task/issue management throughout the life of this project.
-
-The [Pull Requests Section](https://github.com/starlocke/team-lambda-soen-6011/pulls?q=is%3Apr) contains a large history of our practice of the "Gitflow" code management process.
-
-[Gitflow](https://nvie.com/posts/a-successful-git-branching-model/) -- a successful branching model
+- The [Issues Section](https://github.com/starlocke/team-lambda-soen-6011/issues?q=is%3Aissue) contains a large portion of task/issue management throughout the life of this project.
+- The [Pull Requests Section](https://github.com/starlocke/team-lambda-soen-6011/pulls?q=is%3Apr) contains a large history of our practice of the "Gitflow" code management process.
 
 ## Skills
 
-[SESTOPIA-Skills-Selection](SESTOPIA-Skills-Selection)
+- [SESTOPIA-Skills-Selection](SESTOPIA-Skills-Selection)
 (contains links to the drafts of the articles -- which are all outdated -- the real content is in the project source code now)
-
-[TEMPLATE-FOR-YOUR-ARTICLE](TEMPLATE-FOR-YOUR-ARTICLE) -- a template used to kickstart the article writing process
+- [TEMPLATE-FOR-YOUR-ARTICLE](TEMPLATE-FOR-YOUR-ARTICLE) -- a template used to kickstart the article writing process
 
 ## Meeting Notes
 
