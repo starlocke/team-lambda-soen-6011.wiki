@@ -68,6 +68,7 @@ But, there can be others which might be responsible for writing the requirement 
 There are various techniques to perform elicitation-
 
 -   **Brainstorming –** "The purpose of gathering your stakeholders for brainstorming is “to produce numerous new ideas, and to derive from them themes for further analysis [from BABOK].” An analyst should try to secure a representative from each participating stakeholder group in the brainstorming session. If an analyst serves as facilitator of a brainstorming session, she must ensure that while participants feel free to propose new ideas and solutions, they remain focused on the business need at hand and do not engage in scope creep, gold plating, or become distracted with other business issues. All ideas must be recorded so that they are not lost. According to BABOK, the brainstorming method is particularly useful if your project has no clear winning choice for a solution, or if existing proposed solutions are deemed inadequate. The brainstorming process and the resulting follow-up analysis will help ensure that the best possible solution is reached for any business objective."
+
   **Advantages of Brainstorming-**
   - It builds commitment
   - It brings involvement
@@ -90,7 +91,8 @@ There are various techniques to perform elicitation-
 
 	
 -   **Document analysis –** "Document analysis involves gathering and reviewing all existing documentation that is pertinent to your business objective or that may hold data related to a relevant solution. According to BABOK, such documentation may include, “business plans, market studies, contracts, requests for proposal, statements of work, memos, existing guidelines, procedures, training guides, competing product literature, published comparative product reviews, problem reports, customer suggestion logs, and existing system specifications, among others.” In other words, virtually anything that is written related to the project may be useful. This type of elicitation is especially useful when the goal is to update an existing system or when the understanding of an existing system will enhance a new system. However, document analysis alone is rarely enough to thoroughly extract all of the requirements for any given project."
-    **Advantages of Data Analysis-**
+   
+ **Advantages of Data Analysis-**
     - Inexpesive and economical
     - Saves time and effort for later tasks
     - Useful for hypothesis
@@ -98,7 +100,8 @@ There are various techniques to perform elicitation-
 	**Disagvantages of Data Analysis-**
 There are not all that numerous impediments as they are expected worries to know about before picking the strategy or when utilizing it. An underlying worry to consider is that documents are not made with information research goals and subsequently require some insightful abilities.
 -   **Focus Group –** "Focus groups consist of a mix of pre-qualified stakeholders who gather to offer input on the business need at hand and its potential solutions. Focus groups are particularly helpful when key stakeholders are not particularly imaginative or forthcoming; a few more vocal stakeholders may help them think through and articulate solutions. Focus groups are also a good way for time-pressed analysts to get a lot of information at once. They may be conducted in person or virtually. (Key project sponsors or business owners should still be interviewed individually for thorough discovery.)"
-    **Advantages of Focus Group-**
+   
+ **Advantages of Focus Group-**
     - Easy to observe customer reaction
     - Time saving opportunity as we can get the responses right away rather doing the tedious interviews.
     
@@ -107,6 +110,7 @@ There are not all that numerous impediments as they are expected worries to know
     - Expensive to be executed
     - Moderator bias
 -   **Interface Analysis –** "An interface analysis carefully analyzes and deconstructs the way that a user interacts with an application, or the way one application interacts with another. According to BABOK, a thorough interface analysis will describe the purpose of each interface involved and elicit high-level details about it, including outlining its content. This type of elicitation is essential for software solutions, which almost always involve applications interacting with one another and/or users interacting with applications. But, according to BABOK, interface analysis can also be useful for non-software solutions (such as defining deliverables by third parties)."
+
     **Advantages of Interface Analysis-**
     - More accurate project planning is possible
     - Saves time and cost
@@ -133,7 +137,8 @@ It can be of two types-
     - Quality of data by interviewer
     - Manual data entry
 -   **Observation (job shadowing) –** "Observation is quite helpful when considering a project that will change or enhance current processes. According to BABOK, two basic types of observation are available to an analyst: (1) passive observation, where the analyst merely watches someone working but does not interrupt or engage the worker in any way, and (2) active observation, where an analyst asks questions throughout the process to be sure she understands and even attempts portions of the work. The nature of an analyst’s project will dictate the level of detail an observation should encompass. As with interviews, it is a good practice for an analyst to provide notes from her observations and/or a verbal description of her understanding of the work for the worker to review in order to be sure that there were no misunderstandings of the process."
-    **Advantages of Observation-**
+   
+ **Advantages of Observation-**
     - Simple technique
     - Useful for hypothesis framing
     - Great accuracy
@@ -146,7 +151,8 @@ It can be of two types-
     - Personal bias of the observer
     - Expensive
 -   **Prototyping (storyboarding, navigation flow, paper prototyping, screen flows) –** "Prototyping is especially valuable for stakeholders such as business owners and end users who may not understand all of the technical aspects of requirements, but will better relate to a visual representation of the end product. To quote BABOK, “Stakeholders often find prototyping to be a concrete means of identifying, describing and validating their interface needs.” The prototyping process is normally iterative, improving as more input and evaluation are gleaned from stakeholders. Prototyping may be an interactive screen (normally consisting of hypertext only with no real data behind it), a mock-up (such as a PowerPoint), a navigation flow (such as a Visio diagram), or a storyboard. Simple, throwaway prototypes (such as pencil sketches) may be done in the initial stages of discovery, and more detailed, interactive prototypes may be done once business requirements have been identified. At the latter, more detailed prototype stage,prototype features must fulfill previously identified business needs as outlined in the requirements."
-    **Advantages of Prototyping-**
+  
+ **Advantages of Prototyping-**
     - Reduced time and costs
     - Improved and increased user involvement
     
@@ -156,7 +162,8 @@ It can be of two types-
     - Developer misunderstanding of user objectives
     - Excessive Development Time
 -   **Requirements workshops –** "A requirements workshop involves gathering a previously identified stakeholders in a structured setting for a defined amount of time in order to elicit, refine, and/or edit requirements. To be successful, requirements workshops must include a recorder (or scribe) to record participants’ input, and a facilitator to direct the discussion. Because participants’ may also brainstorm together and listen to each others’ input, they can provide immediate feedback and refinements to identified business needs, which can ensure a fast, effective elicitation of requirements."
-    **Advantages of requirements workshops-**
+   
+ **Advantages of requirements workshops-**
     -  Clients are typically propelled 
     - Have adaptability over length and recurrence of meetings 
     - Can offer a progression of workshops that expand on each other 
@@ -168,6 +175,7 @@ It can be of two types-
 
 Taking care of enormous classes for hands-on training might be troublesome.
 -   **Survey/questionnaire –** "While they preclude the opportunity for in-person, ad hoc conversations, surveys are useful for quickly gathering data from a large group of participants. Because free online survey software is readily available, surveys are an inexpensive way to gather objective input from customers or potential end users. As with selecting stakeholders, a successful survey or questionnaire must have well-chosen participants. As one researcher notes, questionnaires “can be useful when the population is large enough, and the issues addressed are clear enough to all concerned.” Surveys can be structured to offer a series of finite choices for feedback, or they can offer open-ended input, depending on the needs of the project at hand. Open-ended surveys are useful for a broader discovery of business needs; however, the larger the number of participants in open-ended surveys, the more prohibitive they are to analyze. Survey wording must be unambiguous and precise. It is good practice for an analyst to politely request that survey participants respond by a reasonable deadline and that they keep any proprietary business information contained within the survey confidential."
+
 **Advantages of survey/ questionnaire-**
 - Inexpensive
 - Practical
