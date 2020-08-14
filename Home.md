@@ -10,6 +10,10 @@ This wiki contains various working documents and artifacts.
 
 The [Issues Section](https://github.com/starlocke/team-lambda-soen-6011/issues?q=is%3Aissue) contains a large portion of task/issue management throughout the life of this project.
 
+The [Pull Requests Section](https://github.com/starlocke/team-lambda-soen-6011/pulls?q=is%3Apr) contains a large history of our practice of the "Gitflow" code management process.
+
+[Gitflow](https://nvie.com/posts/a-successful-git-branching-model/) -- a successful branching model
+
 ## Skills
 
 [SESTOPIA-Skills-Selection](SESTOPIA-Skills-Selection)
