@@ -33,6 +33,10 @@
 * [W3C Markup Validation Service](https://validator.w3.org/)
 * [W3C CSS Validation Service](http://jigsaw.w3.org/css-validator/)
 
+## Academia
+
+* Concordia University. Summer 2020. SOEN 6011 "Software Processes" Course, by Professor P. Kamthan.
+
 ## Leftovers
 
 * [Grav](https://getgrav.org/) -- candidate website engine/framework
